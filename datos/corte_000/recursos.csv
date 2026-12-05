@@ -1,0 +1,78 @@
+﻿id_recurso,tipo_recurso,institucion,nombre_recurso,clave_localidad_base,clave_localidad_actual,latitud,longitud,capacidad,unidad_capacidad,estado,fecha_hora_actualizacion
+REC-001,centro_salud,IMSS-Bienestar,Centro de Salud Huehuetla,130270001,130270001,20.461194,-98.079709,9,camas,operando,2026-12-04T16:39:00-06:00
+REC-002,brigada_rescate,Protección Civil Estatal,Brigada rescate PROT-990,130270001,130270036,20.546756,-98.06119,11,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-003,ambulancia,Cruz Roja Mexicana,Ambulancia CRUZ-810,130270001,130270090,20.441945,-98.071166,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-004,camioneta_4x4,Protección Civil Estatal,Camioneta 4x4 PROT-369,130270001,130270001,20.459757,-98.079195,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-005,camioneta_4x4,Protección Civil Municipal,Camioneta 4x4 PROT-616,130270001,130270036,20.543947,-98.060866,5,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-006,maquinaria_pesada,Obras Públicas Estatal,Maquinaria pesada OBRA-432,130270001,130270036,20.543161,-98.058617,1,unidades,en_mision,2026-12-04T17:57:00-06:00
+REC-007,centro_salud,IMSS-Bienestar,Centro de Salud San Bartolo Tutotepec,130530001,130530001,20.39779,-98.202103,4,camas,operando,2026-12-04T10:10:00-06:00
+REC-008,brigada_rescate,Protección Civil Municipal,Brigada rescate PROT-730,130530001,130600005,20.374704,-98.229356,11,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-009,ambulancia,Cruz Roja Mexicana,Ambulancia CRUZ-947,130530001,130600001,20.336335,-98.228939,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-010,camioneta_4x4,Guardia Nacional,Camioneta 4x4 GUAR-262,130530001,130530091,20.451649,-98.252036,6,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-011,brigada_rescate,Protección Civil Municipal,Brigada rescate PROT-305,130530001,130600037,20.305527,-98.220125,6,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-012,maquinaria_pesada,SEDENA Plan DN-III-E,Maquinaria pesada SEDE-461,130530001,130530001,20.398665,-98.202356,1,unidades,en_mision,2026-12-04T17:57:00-06:00
+REC-013,centro_salud,IMSS-Bienestar,Centro de Salud Tenango de Doria,130600001,130600001,20.338865,-98.226701,4,camas,operando,2026-12-04T16:01:00-06:00
+REC-014,brigada_rescate,Bomberos voluntarios,Brigada rescate BOMB-347,130600001,130040003,20.339404,-98.394889,6,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-015,ambulancia,IMSS-Bienestar,Ambulancia IMSS-313,130600001,130530001,20.397856,-98.201683,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-016,camioneta_4x4,Guardia Nacional,Camioneta 4x4 GUAR-714,130600001,130600061,20.336207,-98.229551,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-017,camioneta_4x4,Protección Civil Municipal,Camioneta 4x4 PROT-326,130600001,130600005,20.37124,-98.2263,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-018,pipa_agua,CONAGUA,Pipa agua CONA-267,130600001,130270036,20.543481,-98.061464,15000,litros,en_mision,2026-12-04T17:57:00-06:00
+REC-019,maquinaria_pesada,SEDENA Plan DN-III-E,Maquinaria pesada SEDE-504,130600001,130530001,20.397715,-98.2004,1,unidades,en_mision,2026-12-04T17:57:00-06:00
+REC-020,unidad_medica_movil,Cruz Roja Mexicana,Unidad medica movil CRUZ-309,130600001,130040022,20.379867,-98.331862,18,consultas_por_hora,en_mision,2026-12-04T17:57:00-06:00
+REC-021,centro_salud,IMSS-Bienestar,Centro de Salud Agua Blanca de Iturbide,130040001,130040001,20.351807,-98.355115,9,camas,operando,2026-12-04T10:24:00-06:00
+REC-022,brigada_rescate,Protección Civil Municipal,Brigada rescate PROT-836,130040001,130040004,20.347963,-98.37211,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-023,ambulancia,Protección Civil Municipal,Ambulancia PROT-747,130040001,130040022,20.381423,-98.332689,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-024,camioneta_4x4,Protección Civil Municipal,Camioneta 4x4 PROT-363,130040001,130040003,20.338977,-98.396564,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-025,brigada_rescate,Bomberos voluntarios,Brigada rescate BOMB-791,130040001,130040022,20.382839,-98.33376,9,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-026,maquinaria_pesada,SICT Centro Hidalgo,Maquinaria pesada SICT-748,130040001,130600001,20.33775,-98.224677,1,unidades,en_mision,2026-12-04T17:57:00-06:00
+REC-027,centro_salud,IMSS-Bienestar,Centro de Salud Huejutla de Reyes,130280001,130280001,21.137549,-98.419976,4,camas,operando,2026-12-04T08:29:00-06:00
+REC-028,brigada_rescate,Cruz Roja Mexicana,Brigada rescate CRUZ-208,130280001,130280001,21.138695,-98.422639,6,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-029,ambulancia,Protección Civil Municipal,Ambulancia PROT-229,130280001,130460001,21.172871,-98.608612,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-030,camioneta_4x4,Protección Civil Municipal,Camioneta 4x4 PROT-409,130280001,130280001,21.13866,-98.422128,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-031,brigada_rescate,Protección Civil Municipal,Brigada rescate PROT-155,130280001,130280014,21.163056,-98.487608,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-032,camioneta_4x4,Protección Civil Municipal,Camioneta 4x4 PROT-553,130280001,130280001,21.139791,-98.41826,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-033,maquinaria_pesada,SICT Centro Hidalgo,Maquinaria pesada SICT-891,130280001,130800001,20.949211,-98.383185,1,unidades,en_mision,2026-12-04T17:57:00-06:00
+REC-034,unidad_medica_movil,Cruz Roja Mexicana,Unidad medica movil CRUZ-702,130280001,130280001,21.140518,-98.419446,28,consultas_por_hora,en_mision,2026-12-04T17:57:00-06:00
+REC-035,centro_salud,IMSS-Bienestar,Centro de Salud Atlapexco,130110001,130110001,21.019246,-98.348194,7,camas,operando,2026-12-04T14:29:00-06:00
+REC-036,brigada_rescate,Cruz Roja Mexicana,Brigada rescate CRUZ-540,130110001,130110005,21.042815,-98.401827,11,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-037,ambulancia,Protección Civil Municipal,Ambulancia PROT-935,130110001,130280001,21.141325,-98.419595,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-038,camioneta_4x4,Protección Civil Estatal,Camioneta 4x4 PROT-717,130110001,130800016,20.913313,-98.396703,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-039,camioneta_4x4,Protección Civil Municipal,Camioneta 4x4 PROT-904,130110001,130110006,21.040934,-98.373304,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-040,maquinaria_pesada,SEDENA Plan DN-III-E,Maquinaria pesada SEDE-659,130110001,130110005,21.04287,-98.400164,1,unidades,en_mision,2026-12-04T17:57:00-06:00
+REC-041,unidad_medica_movil,Secretaría de Salud de Hidalgo,Unidad medica movil SECR-292,130110001,130800016,20.913205,-98.396009,19,consultas_por_hora,en_mision,2026-12-04T17:57:00-06:00
+REC-042,centro_salud,IMSS-Bienestar,Centro de Salud Yahualica,130800001,130800001,20.953019,-98.383128,7,camas,operando,2026-12-04T13:04:00-06:00
+REC-043,brigada_rescate,Protección Civil Municipal,Brigada rescate PROT-927,130800001,130730033,20.956217,-98.660248,12,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-044,ambulancia,Cruz Roja Mexicana,Ambulancia CRUZ-758,130800001,130800003,20.908947,-98.385688,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-045,camioneta_4x4,Protección Civil Estatal,Camioneta 4x4 PROT-578,130800001,130780017,20.890303,-98.26044,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-046,pipa_agua,CAASIM,Pipa agua CAAS-586,130800001,130800001,20.94916,-98.382781,20000,litros,fuera_de_servicio,2026-12-04T15:37:00-06:00
+REC-047,centro_salud,IMSS-Bienestar,Centro de Salud San Felipe Orizatlán,130460001,130460001,21.172824,-98.608602,6,camas,operando,2026-12-04T09:31:00-06:00
+REC-048,brigada_rescate,Cruz Roja Mexicana,Brigada rescate CRUZ-346,130460001,130460001,21.172617,-98.605557,10,personas,fuera_de_servicio,2026-12-04T17:25:00-06:00
+REC-049,ambulancia,Cruz Roja Mexicana,Ambulancia CRUZ-467,130460001,130730033,20.95812,-98.659996,2,pacientes,en_mision,2026-12-04T17:57:00-06:00
+REC-050,camioneta_4x4,Guardia Nacional,Camioneta 4x4 GUAR-940,130460001,130730011,21.099083,-98.662374,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-051,camioneta_4x4,Protección Civil Estatal,Camioneta 4x4 PROT-705,130460001,130730001,20.989231,-98.660244,5,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-052,pipa_agua,Protección Civil Municipal,Pipa agua PROT-693,130460001,130280001,21.138051,-98.418703,20000,litros,en_mision,2026-12-04T17:57:00-06:00
+REC-053,maquinaria_pesada,SICT Centro Hidalgo,Maquinaria pesada SICT-912,130460001,130460001,21.17264,-98.606411,1,unidades,en_mision,2026-12-04T17:57:00-06:00
+REC-054,unidad_medica_movil,Cruz Roja Mexicana,Unidad medica movil CRUZ-633,130460001,130460001,21.171675,-98.608407,24,consultas_por_hora,en_mision,2026-12-04T17:57:00-06:00
+REC-055,centro_salud,IMSS-Bienestar,Centro de Salud Tlanchinol,130730001,130730001,20.988448,-98.660366,10,camas,operando,2026-12-04T09:18:00-06:00
+REC-056,brigada_rescate,Bomberos voluntarios,Brigada rescate BOMB-741,130730001,130460001,21.168635,-98.608316,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-057,ambulancia,IMSS-Bienestar,Ambulancia IMSS-519,130730001,130730001,20.987382,-98.660301,2,pacientes,disponible,2026-12-04T13:01:00-06:00
+REC-058,camioneta_4x4,Protección Civil Estatal,Camioneta 4x4 PROT-246,130730001,130730038,21.042926,-98.610946,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-059,brigada_rescate,Protección Civil Municipal,Brigada rescate PROT-116,130730001,130730038,21.040458,-98.613782,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-060,maquinaria_pesada,Obras Públicas Estatal,Maquinaria pesada OBRA-785,130730001,130730001,20.989656,-98.659262,1,unidades,disponible,2026-12-04T11:56:00-06:00
+REC-061,unidad_medica_movil,IMSS-Bienestar,Unidad medica movil IMSS-651,130730001,130730033,20.954578,-98.660468,24,consultas_por_hora,en_mision,2026-12-04T17:57:00-06:00
+REC-062,centro_salud,IMSS-Bienestar,Centro de Salud Xochiatipan,130780001,130780001,20.836841,-98.283128,8,camas,operando,2026-12-04T10:48:00-06:00
+REC-063,brigada_rescate,Protección Civil Municipal,Brigada rescate PROT-487,130780001,130800016,20.915975,-98.398076,9,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-064,ambulancia,Cruz Roja Mexicana,Ambulancia CRUZ-996,130780001,130780001,20.833048,-98.284012,2,pacientes,disponible,2026-12-04T11:26:00-06:00
+REC-065,camioneta_4x4,Protección Civil Estatal,Camioneta 4x4 PROT-865,130780001,130780018,20.845842,-98.334294,5,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-066,brigada_rescate,Bomberos voluntarios,Brigada rescate BOMB-673,130780001,130780022,20.843526,-98.268004,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-067,camioneta_4x4,Guardia Nacional,Camioneta 4x4 GUAR-597,130780001,130780001,20.836963,-98.283797,8,personas,fuera_de_servicio,2026-12-04T16:37:00-06:00
+REC-068,maquinaria_pesada,SEDENA Plan DN-III-E,Maquinaria pesada SEDE-386,130780001,130780001,20.834128,-98.2836,1,unidades,disponible,2026-12-04T16:04:00-06:00
+REC-069,hospital,IMSS-Bienestar,Hospital General Huejutla de Reyes,130280001,130280001,21.138861,-98.420418,31,camas,operando,2026-12-04T14:10:00-06:00
+REC-070,hospital,IMSS-Bienestar,Hospital General Tlanchinol,130730001,130730001,20.990112,-98.658352,53,camas,operando,2026-12-04T15:33:00-06:00
+REC-071,helicoptero,Gobierno del Estado,Helicoptero GOBI-271,130280001,130280206,21.152547,-98.388341,8,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-072,helicoptero,Gobierno del Estado,Helicoptero GOBI-967,130600001,130460048,21.256014,-98.595912,7,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-073,camion_carga,Protección Civil Estatal,Camion carga PROT-154,130280001,130460001,21.171871,-98.606805,6,toneladas,en_mision,2026-12-04T17:57:00-06:00
+REC-074,camion_carga,SEDENA Plan DN-III-E,Camion carga SEDE-285,130600001,130600001,20.340025,-98.226521,5,toneladas,en_mision,2026-12-04T17:57:00-06:00
+REC-075,camion_carga,SEDENA Plan DN-III-E,Camion carga SEDE-383,130460001,130280001,21.14002,-98.423083,6,toneladas,en_mision,2026-12-04T17:57:00-06:00
+REC-076,lancha,SEMAR,Lancha SEMA-765,130280001,130280001,21.136998,-98.419963,10,personas,en_mision,2026-12-04T17:57:00-06:00
+REC-077,lancha,Protección Civil Estatal,Lancha PROT-585,130110001,130110002,20.982634,-98.363752,9,personas,en_mision,2026-12-04T17:57:00-06:00

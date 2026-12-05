@@ -1,0 +1,23 @@
+﻿id_albergue,nombre,tipo_inmueble,clave_localidad,latitud,longitud,capacidad_personas,ocupacion_actual,estado,tiene_agua,tiene_electricidad,tiene_sanitarios,atencion_medica,alerta_sanitaria,observaciones,fecha_hora_actualizacion
+ALB-001,"Telesecundaria No. 12, Huehuetla",Telesecundaria,130270001,20.457937,-98.077706,40,22,abierto,si,no,si,si,no,,2026-12-04T06:54:49-06:00
+ALB-002,"Auditorio municipal, Huehuetla",Auditorio municipal,130270001,20.459172,-98.078131,160,90,abierto,si,si,si,si,no,,2026-12-04T13:36:42-06:00
+ALB-003,"Templo de San Juan, San Bartolo Tutotepec",Templo,130530001,20.396418,-98.204523,80,52,abierto,si,no,si,si,no,,2026-12-04T05:47:56-06:00
+ALB-004,"Templo de la Asunción, San Bartolo Tutotepec",Templo,130530001,20.400473,-98.199696,86,83,abierto,si,no,si,si,no,,2026-12-04T07:16:46-06:00
+ALB-005,"Salón ejidal, Tenango de Doria",Salón ejidal,130600001,20.339964,-98.228044,90,63,abierto,si,si,si,si,no,,2026-12-04T17:08:21-06:00
+ALB-006,"Bachillerato CECyTEH, Tenango de Doria",Bachillerato,130600001,20.338165,-98.228898,200,133,abierto,si,si,si,no,no,,2026-12-04T12:42:20-06:00
+ALB-007,"Telesecundaria No. 221, Agua Blanca de Iturbide",Telesecundaria,130040001,20.347659,-98.355446,150,91,abierto,si,si,si,no,no,,2026-12-04T13:47:18-06:00
+ALB-008,"Escuela Primaria Ignacio Zaragoza, Agua Blanca de Iturbide",Escuela Primaria,130040001,20.348304,-98.35296,40,12,abierto,no,si,si,si,no,,2026-12-04T16:35:04-06:00
+ALB-009,"Bachillerato Telebachillerato, Chichicaxtle",Bachillerato,130040008,20.370202,-98.374732,80,41,abierto,si,no,si,no,no,,2026-12-04T17:16:22-06:00
+ALB-010,"Auditorio municipal, Huejutla de Reyes",Auditorio municipal,130280001,21.136458,-98.419037,60,41,abierto,no,no,si,no,no,,2026-12-03T22:35:31-06:00
+ALB-011,"Unidad deportiva, Huejutla de Reyes",Unidad deportiva,130280001,21.139753,-98.423885,54,54,lleno,no,si,si,no,no,,2026-12-04T02:52:51-06:00
+ALB-012,"Unidad deportiva, Atlapexco",Unidad deportiva,130110001,21.015532,-98.351501,140,95,abierto,si,no,si,no,no,,2026-12-04T14:32:12-06:00
+ALB-013,"Bachillerato CECyTEH, Yahualica",Bachillerato,130800001,20.951846,-98.383725,40,22,abierto,si,si,si,si,no,,2026-12-04T12:22:05-06:00
+ALB-014,"Telesecundaria No. 12, Yahualica",Telesecundaria,130800001,20.9497,-98.384382,130,71,abierto,no,no,no,si,no,,2026-12-04T17:43:21-06:00
+ALB-015,"Templo de San Miguel, San Felipe Orizatlán",Templo,130460001,21.171623,-98.608893,140,91,abierto,si,no,si,si,no,,2026-12-04T05:14:59-06:00
+ALB-016,"Salón ejidal, Las Piedras (Micrópolis Ecológica las Piedras)",Salón ejidal,130460044,21.356273,-98.503436,40,21,abierto,no,si,si,no,no,,2026-12-04T14:56:32-06:00
+ALB-017,"Salón ejidal, Tlanchinol",Salón ejidal,130730001,20.989529,-98.657092,150,90,abierto,si,si,si,no,no,,2026-12-04T07:41:24-06:00
+ALB-018,"Templo de San Juan, Tlanchinol",Templo,130730001,20.99183,-98.659568,60,45,abierto,si,si,si,si,no,,2026-12-04T17:09:23-06:00
+ALB-019,"Escuela Primaria Lázaro Cárdenas, Santa María Catzotipan (Santa María Tepetzintla)",Escuela Primaria,130730038,21.04256,-98.612393,180,98,abierto,no,si,si,no,no,,2026-12-04T12:32:53-06:00
+ALB-020,"Telesecundaria No. 221, Xochiatipan",Telesecundaria,130780001,20.838535,-98.284452,40,18,abierto,si,si,si,no,no,,2026-12-04T15:09:14-06:00
+ALB-021,"Templo de San Miguel, Xochiatipan",Templo,130780001,20.836538,-98.28558,70,44,abierto,si,si,si,si,no,,2026-12-04T09:21:43-06:00
+ALB-022,"Unidad deportiva, Ohuatipa",Unidad deportiva,130780017,20.889683,-98.264347,40,14,abierto,si,si,si,si,no,,2026-12-04T09:40:09-06:00

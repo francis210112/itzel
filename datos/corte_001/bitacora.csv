@@ -1,0 +1,595 @@
+﻿tabla,llave,columna,valor_original,valor_nuevo,motivo
+albergues,ALB-007,tiene_agua,1,si,sí/no unificado
+albergues,ALB-012,tiene_agua,Sí,si,sí/no unificado
+albergues,ALB-020,tiene_agua,1,si,sí/no unificado
+albergues,ALB-001,tiene_sanitarios,SI,si,sí/no unificado
+albergues,ALB-006,tiene_sanitarios,SI,si,sí/no unificado
+albergues,ALB-017,tiene_sanitarios,1,si,sí/no unificado
+hogares,HOG-01362,latitud/longitud,,,REVISAR: sin coordenadas
+inventario_acopio,CAC-01|Arroz 1 kg,unidad,Bolsas,bolsas,unidad unificada
+inventario_acopio,CAC-01|Colchoneta,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-01|Despensa básica,unidad,paq,paquetes,unidad unificada
+inventario_acopio,CAC-02|Pañal adulto,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-02|Toalla sanitaria,unidad,Paquetes,paquetes,unidad unificada
+inventario_acopio,CAC-03|Agua embotellada 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-04|Cobija,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-04|Despensa básica,unidad,paq,paquetes,unidad unificada
+inventario_acopio,CAC-04|Lona impermeable,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-05|Lona impermeable,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-06|Frijol 1 kg,unidad,Bolsas,bolsas,unidad unificada
+inventario_acopio,CAC-06|Pañal infantil,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-07|Leche UHT 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-08|Colchoneta,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-08|Leche UHT 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-09|Lona impermeable,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-09|Ropa (paquete),unidad,Paquetes,paquetes,unidad unificada
+inventario_acopio,CAC-10|Cloro 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-10|Kit de higiene personal,unidad,kit,kits,unidad unificada
+inventario_acopio,CAC-10|Lata de atún,unidad,pzas,piezas,unidad unificada
+inventario_acopio,CAC-10|Pañal infantil,unidad,pzas,piezas,unidad unificada
+inventario_acopio,CAC-10|Toalla sanitaria,unidad,Paquetes,paquetes,unidad unificada
+personas,PER-000073,nombre,TERESA,Teresa,nombre en mayúsculas/minúsculas
+personas,PER-000245,nombre,VICTORIA,Victoria,nombre en mayúsculas/minúsculas
+personas,PER-000282,nombre,EFRAÍN,Efraín,nombre en mayúsculas/minúsculas
+personas,PER-000413,nombre,RICARDO,Ricardo,nombre en mayúsculas/minúsculas
+personas,PER-001001,nombre,PAOLA,Paola,nombre en mayúsculas/minúsculas
+personas,PER-001098,nombre,CLAUDIA,Claudia,nombre en mayúsculas/minúsculas
+personas,PER-001227,nombre,ARTURO,Arturo,nombre en mayúsculas/minúsculas
+personas,PER-004867,nombre,ISIDRO,Isidro,nombre en mayúsculas/minúsculas
+personas,PER-004978,nombre,ESPERANZA,Esperanza,nombre en mayúsculas/minúsculas
+personas,PER-005009,nombre,ADRIANA,Adriana,nombre en mayúsculas/minúsculas
+personas,PER-005163,nombre,EFRAÍN,Efraín,nombre en mayúsculas/minúsculas
+personas,PER-005182,nombre,ADRIANA,Adriana,nombre en mayúsculas/minúsculas
+personas,PER-005297,nombre,ELENA,Elena,nombre en mayúsculas/minúsculas
+personas,PER-000073,primer_apellido,MARGARITO,Margarito,nombre en mayúsculas/minúsculas
+personas,PER-000245,primer_apellido,MORALES,Morales,nombre en mayúsculas/minúsculas
+personas,PER-000282,primer_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-000413,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-001001,primer_apellido,GUTIÉRREZ,Gutiérrez,nombre en mayúsculas/minúsculas
+personas,PER-001098,primer_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-001227,primer_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-004867,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-004978,primer_apellido,RAMÍREZ,Ramírez,nombre en mayúsculas/minúsculas
+personas,PER-005009,primer_apellido,VÁZQUEZ,Vázquez,nombre en mayúsculas/minúsculas
+personas,PER-005163,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-005182,primer_apellido,AUSTRIA,Austria,nombre en mayúsculas/minúsculas
+personas,PER-005297,primer_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-000073,segundo_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-000245,segundo_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-000282,segundo_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-000413,segundo_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-001001,segundo_apellido,VARGAS,Vargas,nombre en mayúsculas/minúsculas
+personas,PER-001098,segundo_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-001227,segundo_apellido,ALDANA,Aldana,nombre en mayúsculas/minúsculas
+personas,PER-004867,segundo_apellido,JIMÉNEZ,Jiménez,nombre en mayúsculas/minúsculas
+personas,PER-004978,segundo_apellido,DÍAZ,Díaz,nombre en mayúsculas/minúsculas
+personas,PER-005009,segundo_apellido,BAUTISTA,Bautista,nombre en mayúsculas/minúsculas
+personas,PER-005163,segundo_apellido,BAUTISTA,Bautista,nombre en mayúsculas/minúsculas
+personas,PER-005182,segundo_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-005297,segundo_apellido,VARGAS,Vargas,nombre en mayúsculas/minúsculas
+personas,PER-000326,sexo,F,M,sexo unificado (H/M)
+personas,PER-000431,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000452,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000453,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-000831,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000832,sexo,h,H,sexo unificado (H/M)
+personas,PER-001105,sexo,h,H,sexo unificado (H/M)
+personas,PER-001788,sexo,F,M,sexo unificado (H/M)
+personas,PER-002021,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002176,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003559,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003633,sexo,masc,H,sexo unificado (H/M)
+personas,PER-003941,sexo,F,M,sexo unificado (H/M)
+personas,PER-004179,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004559,sexo,h,H,sexo unificado (H/M)
+personas,PER-004561,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004870,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004996,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-005025,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-005028,sexo,h,H,sexo unificado (H/M)
+personas,PER-005094,sexo,h,H,sexo unificado (H/M)
+personas,PER-005097,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-005150,sexo,F,M,sexo unificado (H/M)
+personas,PER-005160,sexo,F,M,sexo unificado (H/M)
+personas,PER-005171,sexo,h,H,sexo unificado (H/M)
+personas,PER-005180,sexo,h,H,sexo unificado (H/M)
+personas,PER-005209,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005211,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005214,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-005220,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-005253,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005265,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-005277,sexo,h,H,sexo unificado (H/M)
+personas,PER-005287,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005308,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005311,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000412,edad,1 años,1,formato numérico
+personas,PER-001726,edad,29 años,29,formato numérico
+personas,PER-003555,edad,64 años,64,formato numérico
+personas,PER-004560,edad,33 años,33,formato numérico
+personas,PER-004947,edad,9 años,9,formato numérico
+personas,PER-004994,edad,0 años,0,formato numérico
+personas,PER-005302,edad,15 años,15,formato numérico
+reportes_ciudadanos,REP-000525,fecha_hora_reporte,03/12/2026 21:29,2026-12-03T21:29:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001187,fecha_hora_reporte,04/12/2026 07:23,2026-12-04T07:23:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001501,fecha_hora_reporte,04/12/2026 16:12,2026-12-04T16:12:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001614,fecha_hora_reporte,04/12/2026 18:51,2026-12-04T18:51:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001621,fecha_hora_reporte,04/12/2026 18:54,2026-12-04T18:54:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001714,fecha_hora_reporte,04/12/2026 20:23,2026-12-04T20:23:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001782,fecha_hora_reporte,04/12/2026 21:20,2026-12-04T21:20:00-06:00,formato de fecha
+reportes_ciudadanos,REP-002074,fecha_hora_reporte,05/12/2026 00:48,2026-12-05T00:48:00-06:00,formato de fecha
+reportes_ciudadanos,REP-002103,fecha_hora_reporte,05/12/2026 01:05,2026-12-05T01:05:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000143,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000215,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000216,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000249,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000300,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000308,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000332,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000342,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000523,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000618,latitud/longitud,"-98.215802,20.315957","20.315957,-98.215802",coordenadas invertidas
+reportes_ciudadanos,REP-000625,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000681,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000708,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000740,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000742,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001081,latitud/longitud,"-98.233649,20.334057","20.334057,-98.233649",coordenadas invertidas
+reportes_ciudadanos,REP-001099,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001135,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001137,latitud/longitud,"-98.203784,20.395843","20.395843,-98.203784",coordenadas invertidas
+reportes_ciudadanos,REP-001142,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001275,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001309,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001406,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001457,latitud/longitud,"-98.359911,20.366895","20.366895,-98.359911",coordenadas invertidas
+reportes_ciudadanos,REP-001494,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001499,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001501,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001555,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001575,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001586,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001588,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001591,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001594,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001604,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001621,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001637,latitud/longitud,"-98.07969,20.457713","20.457713,-98.07969",coordenadas invertidas
+reportes_ciudadanos,REP-001650,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001668,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001670,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001685,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001690,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001697,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001702,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001715,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001716,latitud/longitud,"-98.235896,20.33246","20.33246,-98.235896",coordenadas invertidas
+reportes_ciudadanos,REP-001727,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001750,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001752,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001773,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001778,latitud/longitud,"-98.30132,20.370565","20.370565,-98.30132",coordenadas invertidas
+reportes_ciudadanos,REP-001782,latitud/longitud,"-98.341115,21.117868","21.117868,-98.341115",coordenadas invertidas
+reportes_ciudadanos,REP-001783,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001798,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001820,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001835,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001879,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001893,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001910,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001933,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001960,latitud/longitud,"-98.259605,20.889509","20.889509,-98.259605",coordenadas invertidas
+reportes_ciudadanos,REP-001971,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001982,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001985,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002009,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002010,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002042,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002043,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002049,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002053,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002077,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002090,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002093,latitud/longitud,"-98.228362,20.339484","20.339484,-98.228362",coordenadas invertidas
+reportes_ciudadanos,REP-002107,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002140,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002147,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-002161,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000187,municipio,huehuetla,Huehuetla,nombre de municipio unificado
+reportes_ciudadanos,REP-000222,municipio,huehuetla,Huehuetla,nombre de municipio unificado
+reportes_ciudadanos,REP-000655,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000703,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-000848,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-000934,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001307,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001318,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-001332,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-001422,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-001437,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-001572,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-001609,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001639,municipio,yahualica,Yahualica,nombre de municipio unificado
+reportes_ciudadanos,REP-001680,municipio,atlapexco,Atlapexco,nombre de municipio unificado
+reportes_ciudadanos,REP-001756,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001757,municipio,agua blanca de iturbide,Agua Blanca de Iturbide,nombre de municipio unificado
+reportes_ciudadanos,REP-001758,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001774,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-001802,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-001804,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-001843,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001892,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-001969,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001987,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-002074,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-002077,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-002100,municipio,huehuetla,Huehuetla,nombre de municipio unificado
+reportes_ciudadanos,REP-002133,municipio,agua blanca de iturbide,Agua Blanca de Iturbide,nombre de municipio unificado
+reportes_ciudadanos,REP-002143,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-002157,municipio,yahualica,Yahualica,nombre de municipio unificado
+personas,PER-000646,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001316,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001480,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001601,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001698,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001940,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002029,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002078,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002460,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002880,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003710,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003834,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003915,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004341,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004404,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004422,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004660,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004741,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-005198,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-000179,nombre,Itzel,Itzel,REVISAR: posible persona duplicada
+personas,PER-000330,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-000353,nombre,Manuel,Manuel,REVISAR: posible persona duplicada
+personas,PER-000590,nombre,Mateo,Mateo,REVISAR: posible persona duplicada
+personas,PER-000594,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+personas,PER-000646,nombre,Itzel,Itzel,REVISAR: posible persona duplicada
+personas,PER-000839,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-000849,nombre,Felipa,Felipa,REVISAR: posible persona duplicada
+personas,PER-001541,nombre,Martha,Martha,REVISAR: posible persona duplicada
+personas,PER-001601,nombre,Regina,Regina,REVISAR: posible persona duplicada
+personas,PER-001612,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-001698,nombre,Yaretzi,Yaretzi,REVISAR: posible persona duplicada
+personas,PER-001826,nombre,Felipa,Felipa,REVISAR: posible persona duplicada
+personas,PER-002116,nombre,Regina,Regina,REVISAR: posible persona duplicada
+personas,PER-002134,nombre,Pablo,Pablo,REVISAR: posible persona duplicada
+personas,PER-002197,nombre,Manuel,Manuel,REVISAR: posible persona duplicada
+personas,PER-002460,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+personas,PER-002587,nombre,Brenda,Brenda,REVISAR: posible persona duplicada
+personas,PER-002889,nombre,Sebastián,Sebastián,REVISAR: posible persona duplicada
+personas,PER-002890,nombre,Sebastián,Sebastián,REVISAR: posible persona duplicada
+personas,PER-003417,nombre,Martha,Martha,REVISAR: posible persona duplicada
+personas,PER-003834,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-003915,nombre,Brenda,Brenda,REVISAR: posible persona duplicada
+personas,PER-004190,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-004404,nombre,Pablo,Pablo,REVISAR: posible persona duplicada
+personas,PER-004660,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-004715,nombre,Yaretzi,Yaretzi,REVISAR: posible persona duplicada
+personas,PER-004741,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+personas,PER-004803,nombre,Mateo,Mateo,REVISAR: posible persona duplicada
+personas,PER-004991,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+albergues,ALB-001,ocupacion_actual,26,26,REVISAR: en personas.csv se cuentan 27
+albergues,ALB-002,ocupacion_actual,119,119,REVISAR: en personas.csv se cuentan 120
+albergues,ALB-003,ocupacion_actual,80,80,REVISAR: en personas.csv se cuentan 82
+albergues,ALB-004,ocupacion_actual,85,85,REVISAR: en personas.csv se cuentan 88
+albergues,ALB-006,ocupacion_actual,159,159,REVISAR: en personas.csv se cuentan 160
+albergues,ALB-008,ocupacion_actual,17,17,REVISAR: en personas.csv se cuentan 18
+albergues,ALB-009,ocupacion_actual,57,57,REVISAR: en personas.csv se cuentan 58
+albergues,ALB-012,ocupacion_actual,134,134,REVISAR: en personas.csv se cuentan 135
+albergues,ALB-014,ocupacion_actual,94,94,REVISAR: en personas.csv se cuentan 95
+albergues,ALB-016,ocupacion_actual,29,29,REVISAR: en personas.csv se cuentan 30
+hogares,HOG-00090,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-00317,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-00425,integrantes,7,7,REVISAR: en personas.csv se cuentan 8
+hogares,HOG-00464,integrantes,4,4,REVISAR: en personas.csv se cuentan 5
+hogares,HOG-00474,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-00877,integrantes,3,3,REVISAR: en personas.csv se cuentan 4
+hogares,HOG-00941,integrantes,5,5,REVISAR: en personas.csv se cuentan 6
+hogares,HOG-00945,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-01081,integrantes,3,3,REVISAR: en personas.csv se cuentan 4
+hogares,HOG-01236,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+inventario_acopio,CAC-01|Cobija,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-01|Fórmula infantil,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-02|Arroz 1 kg,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-05|Lona impermeable,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-07|Agua embotellada 1 L,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-07|Colchoneta,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-08|Repelente de mosquitos,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+reportes_ciudadanos,REP-000210,descripcion,"Se está moviendo la tierra en la ladera, se escuchan crujidos","Se está moviendo la tierra en la ladera, se escuchan crujidos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001089,descripcion,Árboles caídos bloquean la brecha,Árboles caídos bloquean la brecha,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000069,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000126,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000099,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000011,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001159,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000646,descripcion,"Hay animales muertos en el río, piden retirarlos","Hay animales muertos en el río, piden retirarlos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000919,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000766,descripcion,"Hay niños con fiebre y diarrea, no tenemos suero","Hay niños con fiebre y diarrea, no tenemos suero",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000262,descripcion,"Hay 2 heridos leves en la comunidad, no hay médico","Hay 2 heridos leves en la comunidad, no hay médico",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000189,descripcion,"Persona herida por deslave, necesita ambulancia","Persona herida por deslave, necesita ambulancia",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000242,descripcion,"Se acabaron los víveres, piden despensas para 60 personas","Se acabaron los víveres, piden despensas para 60 personas",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000296,descripcion,"Se cayó una pared de la casa, la familia está en casa de un vecino","Se cayó una pared de la casa, la familia está en casa de un vecino",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000310,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000347,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000349,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001133,descripcion,Se llevó el río 2 casas en la orilla,Se llevó el río 2 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000131,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000428,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000433,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001025,descripcion,"Señor con golpe en la cabeza, lo sacamos del lodo, sigue consciente","Señor con golpe en la cabeza, lo sacamos del lodo, sigue consciente",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000753,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000037,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000584,descripcion,"Ya no hay agua potable en la comunidad, somos como 37 familias","Ya no hay agua potable en la comunidad, somos como 37 familias",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000476,descripcion,Se fue la luz en toda la comunidad,Se fue la luz en toda la comunidad,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000479,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000472,descripcion,"Paola Ortiz no contesta el teléfono desde anoche, por favor ayuden a buscarlo/a","Paola Ortiz no contesta el teléfono desde anoche, por favor ayuden a buscarlo/a",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000519,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000531,descripcion,"La casa se está llenando de agua, somos 13, queremos ir al albergue","La casa se está llenando de agua, somos 13, queremos ir al albergue",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001444,descripcion,"La casa se está llenando de agua, somos 13, queremos ir al albergue","La casa se está llenando de agua, somos 13, queremos ir al albergue",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000616,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000626,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000650,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000651,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000819,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000693,descripcion,"Calles inundadas, el agua llega a la rodilla","Calles inundadas, el agua llega a la rodilla",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000844,descripcion,"Ya no hay agua potable en la comunidad, somos como 43 familias","Ya no hay agua potable en la comunidad, somos como 43 familias",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000707,descripcion,"La casa se está llenando de agua, somos 2, queremos ir al albergue","La casa se está llenando de agua, somos 2, queremos ir al albergue",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000424,descripcion,Se llevó el río 2 casas en la orilla,Se llevó el río 2 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000800,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000885,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001020,descripcion,"Hay animales muertos en el río, piden retirarlos","Hay animales muertos en el río, piden retirarlos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000907,descripcion,Árboles caídos bloquean la brecha,Árboles caídos bloquean la brecha,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000743,descripcion,Árboles caídos bloquean la brecha,Árboles caídos bloquean la brecha,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000950,descripcion,"Se cayó el puente del arroyo, la comunidad quedó incomunicada","Se cayó el puente del arroyo, la comunidad quedó incomunicada",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000995,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001018,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001104,descripcion,Persona diabética sin insulina desde ayer,Persona diabética sin insulina desde ayer,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000960,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000434,descripcion,"Hay 5 personas que no pueden salir de su casa, el río ya rodeó la vivienda","Hay 5 personas que no pueden salir de su casa, el río ya rodeó la vivienda",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001156,descripcion,Se llevó el río 5 casas en la orilla,Se llevó el río 5 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001342,descripcion,"Se acabaron los víveres, piden despensas para 26 personas","Se acabaron los víveres, piden despensas para 26 personas",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000405,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000561,descripcion,"Hay niños con fiebre y diarrea, no tenemos suero","Hay niños con fiebre y diarrea, no tenemos suero",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001195,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001196,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001032,descripcion,"Necesitamos garrafones de agua, hay niños pequeños","Necesitamos garrafones de agua, hay niños pequeños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001263,descripcion,"Deslave cerca de la escuela, hay piedras en el camino","Deslave cerca de la escuela, hay piedras en el camino",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001275,descripcion,"Necesitamos garrafones de agua, hay niños pequeños","Necesitamos garrafones de agua, hay niños pequeños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001280,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000574,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001381,descripcion,Se llevó el río 3 casas en la orilla,Se llevó el río 3 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001469,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000610,descripcion,"Hay niños con fiebre y diarrea, no tenemos suero","Hay niños con fiebre y diarrea, no tenemos suero",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000297,descripcion,"Ya no hay agua potable en la comunidad, somos como 35 familias","Ya no hay agua potable en la comunidad, somos como 35 familias",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000107,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000312,descripcion,"Calles inundadas, el agua llega a la rodilla","Calles inundadas, el agua llega a la rodilla",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001514,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001573,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001579,descripcion,"Señora mayor atrapada en su casa con 7 nietos, no hay por dónde salir","Señora mayor atrapada en su casa con 7 nietos, no hay por dónde salir",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001787,descripcion,"Se está moviendo la tierra en la ladera, se escuchan crujidos","Se está moviendo la tierra en la ladera, se escuchan crujidos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002134,descripcion,"Adultos mayores y niños piden traslado al albergue, son 4","Adultos mayores y niños piden traslado al albergue, son 4",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001624,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001632,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001785,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001669,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002120,descripcion,"No sabemos nada de Diego Tellez desde que creció el río, tiene 20 años","No sabemos nada de Diego Tellez desde que creció el río, tiene 20 años",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001727,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001765,descripcion,"Se está moviendo la tierra en la ladera, se escuchan crujidos","Se está moviendo la tierra en la ladera, se escuchan crujidos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001804,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002029,descripcion,Se llevó el río 3 casas en la orilla,Se llevó el río 3 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001839,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001846,descripcion,"Necesitamos garrafones de agua, hay niños pequeños","Necesitamos garrafones de agua, hay niños pequeños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001869,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002037,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001902,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002125,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001830,descripcion,"Se busca a Javier Flores, 44 años, salió ayer a ver su parcela y no ha regresado","Se busca a Javier Flores, 44 años, salió ayer a ver su parcela y no ha regresado",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001711,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002065,descripcion,"Personas arriba de un árbol junto al arroyo, piden ayuda urgente","Personas arriba de un árbol junto al arroyo, piden ayuda urgente",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002099,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001611,descripcion,Se llevó el río 4 casas en la orilla,Se llevó el río 4 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002079,descripcion,"Se cayó una pared de la casa, la familia está en casa de un vecino","Se cayó una pared de la casa, la familia está en casa de un vecino",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002080,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-002084,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001642,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001779,descripcion,"Señora mayor atrapada en su casa con 3 nietos, no hay por dónde salir","Señora mayor atrapada en su casa con 3 nietos, no hay por dónde salir",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000002,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000006,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000010,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000074,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000078,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000088,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000115,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000124,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000138,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000139,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000148,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000156,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000175,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000181,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000191,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000212,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000223,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000240,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000241,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000253,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000265,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000276,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000282,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000242,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000285,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000286,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000292,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000314,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000319,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000333,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000341,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000365,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000371,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000379,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000386,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000399,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000407,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000417,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000418,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000435,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000450,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000462,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000753,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000037,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000470,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000476,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000478,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000485,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000490,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000528,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000538,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000544,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000556,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000566,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000616,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000585,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000590,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000591,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000594,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000599,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000606,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000607,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000628,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000644,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000663,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000675,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000676,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000678,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000679,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000691,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000694,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000697,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000702,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000704,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000705,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000708,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000722,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000740,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000742,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000777,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000805,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000812,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000816,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000821,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000829,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000854,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000856,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000863,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000869,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000878,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000890,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000898,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000904,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000911,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000948,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000959,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000979,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000983,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000993,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001003,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001006,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001011,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001012,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001016,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001018,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001024,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001075,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001104,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001109,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001139,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001146,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001150,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001183,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001184,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001186,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001239,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001255,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001260,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001294,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001298,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001321,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001325,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001326,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001340,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001341,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001349,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001374,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001397,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001399,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001401,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001402,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001411,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001425,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001448,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001454,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001486,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001488,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001523,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001534,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001536,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001545,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001551,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001583,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001586,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001593,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001595,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001613,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001619,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001955,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001637,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001651,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001655,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001660,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001663,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001665,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001676,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001678,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001683,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001700,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001731,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001734,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001736,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001741,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001747,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001808,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001817,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001827,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001852,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001873,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001879,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001908,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001916,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001922,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001927,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001929,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001952,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001953,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001959,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001973,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001977,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001982,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002003,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002004,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002009,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002011,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002016,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002099,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002069,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002076,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002105,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002109,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002118,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-002123,prioridad,,,REVISAR: sin prioridad

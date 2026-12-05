@@ -1,0 +1,133 @@
+﻿id_tramo,nombre_tramo,clave_localidad_origen,clave_localidad_destino,tipo_via,longitud_km,incluye_puente,estado,causa,fecha_hora_actualizacion
+TRA-001,Agua Blanca de Iturbide – Calabazas Primera Sección,130040001,130040004,terraceria,2.7,no,cerrado,deslave,2026-12-04T14:18:00-06:00
+TRA-002,Agua Blanca de Iturbide – El Remudadero,130040001,130040017,terraceria,2.3,no,parcial,arboles_caidos,2026-12-04T13:23:00-06:00
+TRA-003,Agua Blanca de Iturbide – Sabanillas,130040001,130040025,terraceria,3.3,no,cerrado,deslave,2026-12-04T21:49:58-06:00
+TRA-004,Agua Blanca de Iturbide – San Bartolo Tutotepec,130040001,130530001,carretera_estatal,27.9,no,parcial,deslave,2026-12-04T17:32:00-06:00
+TRA-005,Agua Blanca de Iturbide – Tenango de Doria,130040001,130600001,carretera_estatal,24.1,no,transitable,ninguna,2026-12-04T17:00:00-06:00
+TRA-006,Ejido de Agua Blanca (Cerro Alto) – Sabanillas,130040002,130040025,terraceria,2.4,no,solo_4x4,socavon,2026-12-04T12:50:00-06:00
+TRA-007,Ejido de Calabazas – Calabazas Primera Sección,130040003,130040004,terraceria,4.9,si,transitable,ninguna,2026-12-04T12:31:00-06:00
+TRA-008,Calabazas Primera Sección – Chichicaxtle,130040004,130040008,terraceria,4.0,no,transitable,ninguna,2026-12-04T17:31:00-06:00
+TRA-009,Calabazas Primera Sección – El Remudadero,130040004,130040017,terraceria,3.6,no,parcial,puente_colapsado,2026-12-04T12:03:00-06:00
+TRA-010,Calabazas Primera Sección – Sabanillas,130040004,130040025,terraceria,2.7,no,solo_4x4,socavon,2026-12-04T16:16:00-06:00
+TRA-011,Chichicaxtle – Plan Grande,130040008,130040015,terraceria,3.7,si,transitable,ninguna,2026-12-04T15:59:00-06:00
+TRA-012,Chichicaxtle – El Remudadero,130040008,130040017,terraceria,2.4,no,transitable,ninguna,2026-12-04T16:07:00-06:00
+TRA-013,Plan Grande – Potrero de Monroy,130040015,130040016,terraceria,1.7,no,cerrado,deslave,2026-12-04T15:07:00-06:00
+TRA-014,El Remudadero – San Pedrito,130040017,130040022,camino_rural,5.1,no,parcial,deslave,2026-12-04T16:14:00-06:00
+TRA-015,Atlapexco – Atlaltipa Huitzotlaco,130110001,130110006,camino_rural,4.5,no,transitable,ninguna,2026-12-04T14:32:00-06:00
+TRA-016,Atlapexco – Huejutla de Reyes,130110001,130280001,carretera_estatal,23.7,no,transitable,ninguna,2026-12-04T13:53:00-06:00
+TRA-017,Atlapexco – Xochiatipan,130110001,130780001,carretera_estatal,28.0,no,transitable,ninguna,2026-12-04T13:49:00-06:00
+TRA-018,Atlapexco – Yahualica,130110001,130800001,carretera_estatal,11.7,no,transitable,ninguna,2026-12-04T16:40:00-06:00
+TRA-019,Achiquihuixtla – Atlajco,130110002,130110004,terraceria,4.3,si,transitable,ninguna,2026-12-04T17:42:00-06:00
+TRA-020,Achiquihuixtla – Tecacahuaco,130110002,130110032,camino_rural,9.0,no,transitable,ninguna,2026-12-04T15:02:00-06:00
+TRA-021,Atlajco – Itzócal,130110004,130110019,terraceria,4.0,no,transitable,ninguna,2026-12-04T16:09:00-06:00
+TRA-022,Atlaltipa Mirador – Atlaltipa Huitzotlaco,130110005,130110006,camino_rural,5.4,si,parcial,inundacion,2026-12-04T12:55:00-06:00
+TRA-023,Atlaltipa Mirador – Ixtacuayo,130110005,130110018,terraceria,3.5,si,transitable,ninguna,2026-12-04T13:28:00-06:00
+TRA-024,Atlaltipa Mirador – Itzócal,130110005,130110019,camino_rural,5.2,no,transitable,ninguna,2026-12-04T15:20:00-06:00
+TRA-025,Atlaltipa Huitzotlaco – Ixtacuayo,130110006,130110018,camino_rural,5.4,no,transitable,ninguna,2026-12-04T16:41:00-06:00
+TRA-026,Atlaltipa Huitzotlaco – Itzócal,130110006,130110019,camino_rural,5.8,si,transitable,ninguna,2026-12-04T12:53:00-06:00
+TRA-027,Atlaltipa Huitzotlaco – Tenexco II,130110006,130110036,camino_rural,6.0,no,transitable,ninguna,2026-12-04T14:12:00-06:00
+TRA-028,Ixtacuayo – Tenexco II,130110018,130110036,camino_rural,7.2,no,transitable,ninguna,2026-12-04T13:25:00-06:00
+TRA-029,Los Naranjos – Tenexco II,130110030,130110036,terraceria,5.1,no,transitable,ninguna,2026-12-04T16:01:00-06:00
+TRA-030,Huehuetla – El Plan del Recreo,130270001,130270030,terraceria,0.4,no,solo_4x4,deslave,2026-12-04T13:37:00-06:00
+TRA-031,Huehuetla – Dos Caminos,130270001,130270079,camino_rural,5.4,no,transitable,ninguna,2026-12-04T12:34:00-06:00
+TRA-032,Huehuetla – Cantarranas,130270001,130270090,terraceria,3.6,no,transitable,ninguna,2026-12-04T13:49:00-06:00
+TRA-033,Huehuetla – Los Naranjos,130270001,130270123,camino_rural,6.5,si,transitable,ninguna,2026-12-04T17:43:00-06:00
+TRA-034,Huehuetla – San Bartolo Tutotepec,130270001,130530001,carretera_estatal,23.6,no,transitable,ninguna,2026-12-04T14:26:00-06:00
+TRA-035,Huehuetla – Tenango de Doria,130270001,130600001,carretera_estatal,35.5,si,transitable,ninguna,2026-12-04T12:16:00-06:00
+TRA-036,La Esperanza Número Dos – Poza Grande,130270016,130270031,camino_rural,5.9,no,transitable,ninguna,2026-12-04T15:52:00-06:00
+TRA-037,Juntas Chicas – Poza Grande,130270020,130270031,camino_rural,9.2,si,solo_4x4,deslave,2026-12-04T16:16:00-06:00
+TRA-038,Juntas Chicas – San Esteban,130270020,130270036,camino_rural,6.8,si,transitable,ninguna,2026-12-04T16:07:00-06:00
+TRA-039,El Plan del Recreo – Dos Caminos,130270030,130270079,camino_rural,6.3,no,cerrado,puente_colapsado,2026-12-04T14:03:00-06:00
+TRA-040,El Plan del Recreo – Cantarranas,130270030,130270090,terraceria,3.7,no,transitable,ninguna,2026-12-04T16:03:00-06:00
+TRA-041,San Esteban – Los Naranjos,130270036,130270123,camino_rural,9.7,si,parcial,socavon,2026-12-04T13:53:00-06:00
+TRA-042,La Cruz – Dos Caminos,130270077,130270079,camino_rural,9.7,si,cerrado,deslave,2026-12-04T14:28:00-06:00
+TRA-043,Dos Caminos – Cantarranas,130270079,130270090,terraceria,3.4,no,transitable,ninguna,2026-12-04T17:21:00-06:00
+TRA-044,Huejutla de Reyes – Huitzquilititla,130280001,130280053,camino_rural,6.6,no,transitable,ninguna,2026-12-04T12:26:00-06:00
+TRA-045,Huejutla de Reyes – Xiloco,130280001,130280135,camino_rural,9.2,si,transitable,ninguna,2026-12-04T16:10:00-06:00
+TRA-046,Huejutla de Reyes – Todos por Hidalgo,130280001,130280206,camino_rural,4.9,no,cerrado,deslave,2026-12-04T11:24:00-06:00
+TRA-047,Huejutla de Reyes – Niños Héroes,130280001,130280260,camino_rural,5.7,no,cerrado,deslave,2026-12-04T15:08:00-06:00
+TRA-048,Huejutla de Reyes – San Felipe Orizatlán,130280001,130460001,carretera_estatal,26.6,no,transitable,ninguna,2026-12-04T14:00:00-06:00
+TRA-049,Ateixco – Achichípil,130280014,130280114,camino_rural,7.8,si,transitable,ninguna,2026-12-04T12:17:00-06:00
+TRA-050,Ateixco – Xiloco,130280014,130280135,camino_rural,7.3,no,transitable,ninguna,2026-12-04T13:49:00-06:00
+TRA-051,Huitzacháhuatl – Todos por Hidalgo,130280052,130280206,camino_rural,8.9,no,solo_4x4,puente_colapsado,2026-12-04T23:19:09-06:00
+TRA-052,Huitzacháhuatl – Niños Héroes,130280052,130280260,camino_rural,7.9,no,solo_4x4,deslave,2026-12-04T17:23:00-06:00
+TRA-053,Huitzquilititla – Xiloco,130280053,130280135,terraceria,3.3,no,transitable,ninguna,2026-12-04T15:21:00-06:00
+TRA-054,Acayahual – Amoyahual,130280108,130280155,camino_rural,5.2,si,transitable,ninguna,2026-12-04T16:47:00-06:00
+TRA-055,Xiloco – Amoyahual,130280135,130280155,camino_rural,10.7,no,transitable,ninguna,2026-12-04T14:17:00-06:00
+TRA-056,Todos por Hidalgo – Niños Héroes,130280206,130280260,terraceria,3.2,no,parcial,puente_colapsado,2026-12-04T19:49:20-06:00
+TRA-057,San Felipe Orizatlán – Ahuehuetitla,130460001,130460005,camino_rural,6.4,si,transitable,ninguna,2026-12-04T12:20:00-06:00
+TRA-058,San Felipe Orizatlán – Tlanchinol,130460001,130730001,carretera_estatal,29.5,no,transitable,ninguna,2026-12-04T16:08:00-06:00
+TRA-059,Ahuehuetitla – Ahuaixpa,130460005,130460006,terraceria,3.3,no,cerrado,deslave,2026-12-04T17:20:00-06:00
+TRA-060,Ahuehuetitla – Zapotitla,130460005,130460108,terraceria,3.1,no,transitable,ninguna,2026-12-04T16:08:00-06:00
+TRA-061,Las Piedras (Micrópolis Ecológica las Piedras) – Los Sabinos,130460044,130460050,camino_rural,22.1,si,parcial,inundacion,2026-12-04T15:29:00-06:00
+TRA-062,Potejámel – Los Sabinos,130460048,130460050,camino_rural,8.9,si,cerrado,inundacion,2026-12-04T11:35:00-06:00
+TRA-063,Los Sabinos – Zapote Abajo,130460050,130460097,camino_rural,8.0,no,transitable,ninguna,2026-12-04T15:36:00-06:00
+TRA-064,Zapote Abajo – Zapotitla,130460097,130460108,camino_rural,6.5,no,transitable,ninguna,2026-12-04T14:13:00-06:00
+TRA-065,Zapote Abajo – La Cruz,130460097,130460115,terraceria,3.4,no,transitable,ninguna,2026-12-04T13:56:00-06:00
+TRA-066,Zapote Abajo – Tetlama Grande,130460097,130460124,terraceria,3.4,no,solo_4x4,inundacion,2026-12-04T23:51:30-06:00
+TRA-067,Zapotitla – La Cruz,130460108,130460115,terraceria,4.2,no,transitable,ninguna,2026-12-04T13:58:00-06:00
+TRA-068,Zapotitla – Tetlama Grande,130460108,130460124,terraceria,4.4,no,solo_4x4,inundacion,2026-12-04T15:13:00-06:00
+TRA-069,La Cruz – Tetlama Grande,130460115,130460124,camino_rural,5.1,no,transitable,ninguna,2026-12-04T11:47:00-06:00
+TRA-070,San Bartolo Tutotepec – Calintla,130530001,130530009,terraceria,2.5,si,cerrado,deslave,2026-12-04T20:21:09-06:00
+TRA-071,San Bartolo Tutotepec – El Mavodo,130530001,130530037,terraceria,3.1,no,transitable,ninguna,2026-12-04T13:58:00-06:00
+TRA-072,San Bartolo Tutotepec – San Gabriel,130530001,130530169,camino_rural,5.6,no,cerrado,deslave,2026-12-04T16:14:00-06:00
+TRA-073,San Bartolo Tutotepec – Tenango de Doria,130530001,130600001,carretera_estatal,12.9,si,transitable,ninguna,2026-12-04T15:29:00-06:00
+TRA-074,El Banco – La Ventilla,130530007,130530149,camino_rural,8.8,no,solo_4x4,socavon,2026-12-04T13:14:00-06:00
+TRA-075,Calintla – El Mavodo,130530009,130530037,camino_rural,6.5,no,cerrado,arboles_caidos,2026-12-04T11:54:00-06:00
+TRA-076,Calintla – La Ventilla,130530009,130530149,camino_rural,9.3,si,transitable,ninguna,2026-12-04T15:19:00-06:00
+TRA-077,Calintla – San Gabriel,130530009,130530169,camino_rural,9.5,no,transitable,ninguna,2026-12-04T11:22:00-06:00
+TRA-078,El Mavodo – San Gabriel,130530037,130530169,terraceria,3.3,no,transitable,ninguna,2026-12-04T17:26:00-06:00
+TRA-079,El Nanjo – San Andrés,130530046,130530067,terraceria,3.9,no,solo_4x4,deslave,2026-12-04T17:15:00-06:00
+TRA-080,San Andrés – El Piñal,130530067,130530147,camino_rural,15.2,no,transitable,ninguna,2026-12-04T17:29:00-06:00
+TRA-081,Xuchitlán – La Ventilla,130530091,130530149,camino_rural,7.9,no,solo_4x4,socavon,2026-12-04T17:22:00-06:00
+TRA-082,El Piñal – San Gabriel,130530147,130530169,camino_rural,18.8,si,transitable,ninguna,2026-12-04T17:42:00-06:00
+TRA-083,Tenango de Doria – Santa Mónica,130600001,130600037,camino_rural,4.6,no,parcial,deslave,2026-12-04T16:15:00-06:00
+TRA-084,Tenango de Doria – San José [Colonia],130600001,130600061,terraceria,0.6,no,solo_4x4,puente_colapsado,2026-12-04T12:14:00-06:00
+TRA-085,Tenango de Doria – La Loma,130600001,130600062,terraceria,0.7,si,parcial,socavon,2026-12-04T13:57:00-06:00
+TRA-086,El Casiu – Santa María Temaxcalapa,130600005,130600036,camino_rural,4.3,no,cerrado,puente_colapsado,2026-12-04T13:21:00-06:00
+TRA-087,El Casiu – La Loma,130600005,130600062,camino_rural,4.8,no,parcial,arboles_caidos,2026-12-04T12:11:00-06:00
+TRA-088,El Nanthe – San Nicolás,130600023,130600034,terraceria,4.5,no,transitable,ninguna,2026-12-04T15:22:00-06:00
+TRA-089,El Nanthe – El Lindero,130600023,130600049,camino_rural,12.8,no,solo_4x4,deslave,2026-12-04T17:41:00-06:00
+TRA-090,San Nicolás – Santa Mónica,130600034,130600037,camino_rural,4.8,no,cerrado,arboles_caidos,2026-12-04T15:36:00-06:00
+TRA-091,Santa Mónica – San José [Colonia],130600037,130600061,camino_rural,6.0,si,parcial,puente_colapsado,2026-12-04T15:57:00-06:00
+TRA-092,El Texme – San José [Colonia],130600040,130600061,camino_rural,5.4,no,parcial,puente_colapsado,2026-12-04T12:20:00-06:00
+TRA-093,El Texme – La Loma,130600040,130600062,camino_rural,5.5,no,transitable,ninguna,2026-12-04T12:39:00-06:00
+TRA-094,San José [Colonia] – La Loma,130600061,130600062,terraceria,1.0,no,transitable,ninguna,2026-12-04T14:16:00-06:00
+TRA-095,Tlanchinol – Ixtlapala,130730001,130730022,camino_rural,11.3,si,transitable,ninguna,2026-12-04T14:46:00-06:00
+TRA-096,Tlanchinol – San Cristóbal,130730001,130730033,camino_rural,5.8,no,parcial,puente_colapsado,2026-12-04T20:23:30-06:00
+TRA-097,Tlanchinol – Santa María Catzotipan (Santa María Tepetzintla),130730001,130730038,camino_rural,12.0,no,transitable,ninguna,2026-12-04T12:54:00-06:00
+TRA-098,Tlanchinol – Yahualica,130730001,130800001,carretera_estatal,43.2,si,transitable,ninguna,2026-12-04T14:58:00-06:00
+TRA-099,Cuatlimax – Jalpa,130730011,130730023,camino_rural,7.8,si,transitable,ninguna,2026-12-04T15:13:00-06:00
+TRA-100,Cuatlimax – Santa María Catzotipan (Santa María Tepetzintla),130730011,130730038,camino_rural,11.4,no,transitable,ninguna,2026-12-04T15:23:00-06:00
+TRA-101,Cuatlimax – Temango,130730011,130730040,camino_rural,7.5,no,transitable,ninguna,2026-12-04T17:20:00-06:00
+TRA-102,Cuatlimax – Barrio Nuevo,130730011,130730131,camino_rural,11.4,no,parcial,puente_colapsado,2026-12-04T21:03:17-06:00
+TRA-103,Ixtlapala – Barrio Nuevo,130730022,130730131,camino_rural,4.9,no,transitable,ninguna,2026-12-04T13:25:00-06:00
+TRA-104,Jalpa – Temango,130730023,130730040,camino_rural,5.4,no,transitable,ninguna,2026-12-04T11:37:00-06:00
+TRA-105,Jalpa – Barrio Nuevo,130730023,130730131,camino_rural,11.9,no,transitable,ninguna,2026-12-04T14:29:00-06:00
+TRA-106,Olotla – Pilcuatla,130730025,130730028,camino_rural,5.8,no,parcial,puente_colapsado,2026-12-04T13:52:00-06:00
+TRA-107,Olotla – Santa María Catzotipan (Santa María Tepetzintla),130730025,130730038,camino_rural,14.1,si,cerrado,deslave,2026-12-04T17:07:00-06:00
+TRA-108,Xochiatipan – Pocantla,130780001,130780020,terraceria,4.8,no,solo_4x4,puente_colapsado,2026-12-04T15:15:00-06:00
+TRA-109,Xochiatipan – Santiago II,130780001,130780022,terraceria,3.1,no,transitable,ninguna,2026-12-04T15:18:00-06:00
+TRA-110,Xochiatipan – Xocotitla,130780001,130780028,terraceria,4.8,no,parcial,deslave,2026-12-05T01:58:09-06:00
+TRA-111,Xochiatipan – San Miguel,130780001,130780048,camino_rural,4.8,no,parcial,deslave,2026-12-04T17:20:00-06:00
+TRA-112,Xochiatipan – Yahualica,130780001,130800001,carretera_estatal,26.2,no,transitable,ninguna,2026-12-04T11:35:00-06:00
+TRA-113,Ixtaczoquico – Ohuatipa,130780014,130780017,terraceria,2.7,si,transitable,ninguna,2026-12-04T13:52:00-06:00
+TRA-114,Ixtaczoquico – Nuevo Acatepec (Mezcalapa),130780014,130780033,camino_rural,6.1,no,transitable,ninguna,2026-12-04T13:00:00-06:00
+TRA-115,Ohuatipa – San Miguel,130780017,130780048,camino_rural,6.5,si,transitable,ninguna,2026-12-04T11:58:00-06:00
+TRA-116,Pachiquitla – Pocantla,130780018,130780020,terraceria,3.5,no,transitable,ninguna,2026-12-04T17:37:00-06:00
+TRA-117,Pocantla – Xocotitla,130780020,130780028,camino_rural,6.2,no,cerrado,inundacion,2026-12-04T13:55:00-06:00
+TRA-118,Pocantla – San Miguel,130780020,130780048,terraceria,4.5,no,parcial,puente_colapsado,2026-12-04T16:34:00-06:00
+TRA-119,Santiago II – Hueyajtetl,130780022,130780041,camino_rural,7.9,si,transitable,ninguna,2026-12-04T11:36:00-06:00
+TRA-120,Santiago II – San Miguel,130780022,130780048,camino_rural,4.5,no,transitable,ninguna,2026-12-04T14:01:00-06:00
+TRA-121,Yahualica – Mecatlán,130800001,130800011,terraceria,4.9,no,transitable,ninguna,2026-12-04T13:59:00-06:00
+TRA-122,Yahualica – Tepetitla,130800001,130800021,terraceria,1.9,no,parcial,puente_colapsado,2026-12-04T16:01:00-06:00
+TRA-123,Aguacatitla – Zoquitipán,130800002,130800027,camino_rural,8.9,si,transitable,ninguna,2026-12-04T15:20:00-06:00
+TRA-124,El Arenal – Chompeletla,130800003,130800006,terraceria,3.7,no,transitable,ninguna,2026-12-04T13:35:00-06:00
+TRA-125,El Arenal – Mecatlán,130800003,130800011,camino_rural,4.9,no,transitable,ninguna,2026-12-04T13:12:00-06:00
+TRA-126,El Arenal – Pepeyocatitla,130800003,130800016,terraceria,1.9,no,parcial,inundacion,2026-12-04T14:01:00-06:00
+TRA-127,El Arenal – Santa Teresa,130800003,130800017,terraceria,3.1,no,transitable,ninguna,2026-12-04T12:00:00-06:00
+TRA-128,Atlajco – Chompeletla,130800004,130800006,terraceria,5.0,no,transitable,ninguna,2026-12-04T15:51:00-06:00
+TRA-129,Chompeletla – Santa Teresa,130800006,130800017,terraceria,1.9,no,transitable,ninguna,2026-12-04T11:56:00-06:00
+TRA-130,Mecatlán – Pepeyocatitla,130800011,130800016,terraceria,3.9,no,transitable,ninguna,2026-12-04T14:46:00-06:00
+TRA-131,Pepeyocatitla – Santa Teresa,130800016,130800017,terraceria,5.0,no,transitable,ninguna,2026-12-04T16:25:00-06:00
+TRA-132,Pepeyocatitla – Zoquitipán,130800016,130800027,camino_rural,5.9,no,cerrado,socavon,2026-12-04T11:38:00-06:00

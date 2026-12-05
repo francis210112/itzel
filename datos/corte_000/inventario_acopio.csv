@@ -1,0 +1,251 @@
+﻿id_centro_acopio,nombre_centro,clave_localidad,latitud,longitud,insumo,categoria,unidad,cantidad_disponible,cantidad_minima,fecha_hora_actualizacion
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Agua embotellada 1 L,agua,piezas,1455,444,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Arroz 1 kg,alimento,bolsas,63,74,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Botiquín de primeros auxilios,medicamento,kits,5,7,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Cloro 1 L,higiene,piezas,139,44,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Cobija,abrigo,piezas,,88,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Colchoneta,abrigo,piezas,121,44,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Despensa básica,alimento,paquetes,115,59,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Frijol 1 kg,alimento,bolsas,212,74,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Fórmula infantil,alimento,latas,,14,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Galletas,alimento,paquetes,4,111,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Garrafón de agua 20 L,agua,piezas,56,29,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Jabón de barra,higiene,piezas,158,111,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Kit de higiene personal,higiene,kits,31,59,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Lata de atún,alimento,piezas,454,148,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Leche UHT 1 L,alimento,piezas,291,88,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Linterna con pilas,otros,piezas,68,22,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Lona impermeable,otros,piezas,27,29,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Papel higiénico,higiene,rollos,141,222,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Paracetamol 500 mg,medicamento,cajas,108,37,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Pañal adulto,higiene,piezas,31,88,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Pañal infantil,higiene,piezas,705,296,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Repelente de mosquitos,medicamento,piezas,60,29,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Ropa (paquete),abrigo,paquetes,106,37,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Suero oral,medicamento,sobres,92,185,2026-12-04T17:30:00-06:00
+CAC-01,Centro de acopio DIF Huehuetla,130270001,20.461409,-98.077781,Toalla sanitaria,higiene,paquetes,120,44,2026-12-04T17:30:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Agua embotellada 1 L,agua,piezas,1719,524,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Arroz 1 kg,alimento,bolsas,,87,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Botiquín de primeros auxilios,medicamento,kits,6,8,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Cloro 1 L,higiene,piezas,110,52,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Cobija,abrigo,piezas,34,104,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Colchoneta,abrigo,piezas,39,52,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Despensa básica,alimento,paquetes,186,69,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Frijol 1 kg,alimento,bolsas,196,87,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Fórmula infantil,alimento,latas,8,17,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Galletas,alimento,paquetes,67,131,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Garrafón de agua 20 L,agua,piezas,102,34,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Jabón de barra,higiene,piezas,350,131,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Kit de higiene personal,higiene,kits,61,69,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Lata de atún,alimento,piezas,724,174,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Leche UHT 1 L,alimento,piezas,299,104,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Linterna con pilas,otros,piezas,64,26,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Lona impermeable,otros,piezas,43,34,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Papel higiénico,higiene,rollos,93,262,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Paracetamol 500 mg,medicamento,cajas,14,43,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Pañal adulto,higiene,piezas,239,104,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Pañal infantil,higiene,piezas,1135,349,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Repelente de mosquitos,medicamento,piezas,15,34,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Ropa (paquete),abrigo,paquetes,52,43,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Suero oral,medicamento,sobres,131,218,2026-12-04T16:31:00-06:00
+CAC-02,Bodega de Protección Civil San Bartolo Tutotepec,130530001,20.398981,-98.202503,Toalla sanitaria,higiene,paquetes,132,52,2026-12-04T16:31:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Agua embotellada 1 L,agua,piezas,129,405,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Arroz 1 kg,alimento,bolsas,99,67,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Botiquín de primeros auxilios,medicamento,kits,4,6,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Cloro 1 L,higiene,piezas,103,40,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Cobija,abrigo,piezas,149,81,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Colchoneta,abrigo,piezas,1,40,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Despensa básica,alimento,paquetes,0,54,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Frijol 1 kg,alimento,bolsas,0,67,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Fórmula infantil,alimento,latas,13,13,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Galletas,alimento,paquetes,142,101,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Garrafón de agua 20 L,agua,piezas,9,27,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Jabón de barra,higiene,piezas,95,101,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Kit de higiene personal,higiene,kits,86,54,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Lata de atún,alimento,piezas,141,135,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Leche UHT 1 L,alimento,piezas,58,81,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Linterna con pilas,otros,piezas,32,20,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Lona impermeable,otros,piezas,77,27,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Papel higiénico,higiene,rollos,217,202,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Paracetamol 500 mg,medicamento,cajas,24,33,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Pañal adulto,higiene,piezas,38,81,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Pañal infantil,higiene,piezas,79,270,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Repelente de mosquitos,medicamento,piezas,44,27,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Ropa (paquete),abrigo,paquetes,55,33,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Suero oral,medicamento,sobres,16,169,2026-12-04T17:06:00-06:00
+CAC-03,Presidencia municipal Tenango de Doria,130600001,20.338565,-98.228237,Toalla sanitaria,higiene,paquetes,73,40,2026-12-04T17:06:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Agua embotellada 1 L,agua,piezas,1843,535,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Arroz 1 kg,alimento,bolsas,171,89,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Botiquín de primeros auxilios,medicamento,kits,22,8,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Cloro 1 L,higiene,piezas,119,53,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Cobija,abrigo,piezas,275,107,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Colchoneta,abrigo,piezas,140,53,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Despensa básica,alimento,paquetes,79,71,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Frijol 1 kg,alimento,bolsas,133,89,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Fórmula infantil,alimento,latas,22,17,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Galletas,alimento,paquetes,492,133,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Garrafón de agua 20 L,agua,piezas,113,35,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Jabón de barra,higiene,piezas,58,133,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Kit de higiene personal,higiene,kits,114,71,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Lata de atún,alimento,piezas,189,178,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Leche UHT 1 L,alimento,piezas,0,107,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Linterna con pilas,otros,piezas,41,26,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Lona impermeable,otros,piezas,24,35,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Papel higiénico,higiene,rollos,595,267,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Paracetamol 500 mg,medicamento,cajas,34,44,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Pañal adulto,higiene,piezas,203,107,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Pañal infantil,higiene,piezas,177,356,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Repelente de mosquitos,medicamento,piezas,35,35,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Ropa (paquete),abrigo,paquetes,76,44,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Suero oral,medicamento,sobres,59,222,2026-12-04T16:40:00-06:00
+CAC-04,Bodega de Protección Civil Agua Blanca de Iturbide,130040001,20.34874,-98.359032,Toalla sanitaria,higiene,paquetes,44,53,2026-12-04T16:40:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Agua embotellada 1 L,agua,piezas,1552,960,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Arroz 1 kg,alimento,bolsas,333,160,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Botiquín de primeros auxilios,medicamento,kits,44,16,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Cloro 1 L,higiene,piezas,323,96,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Cobija,abrigo,piezas,388,192,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Colchoneta,abrigo,piezas,153,96,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Despensa básica,alimento,paquetes,465,128,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Frijol 1 kg,alimento,bolsas,250,160,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Fórmula infantil,alimento,latas,62,32,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Galletas,alimento,paquetes,284,240,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Garrafón de agua 20 L,agua,piezas,226,64,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Jabón de barra,higiene,piezas,740,240,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Kit de higiene personal,higiene,kits,185,128,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Lata de atún,alimento,piezas,333,320,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Leche UHT 1 L,alimento,piezas,593,192,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Linterna con pilas,otros,piezas,66,48,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Lona impermeable,otros,piezas,,64,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Papel higiénico,higiene,rollos,346,480,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Paracetamol 500 mg,medicamento,cajas,193,80,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Pañal adulto,higiene,piezas,407,192,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Pañal infantil,higiene,piezas,973,640,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Repelente de mosquitos,medicamento,piezas,168,64,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Ropa (paquete),abrigo,paquetes,161,80,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Suero oral,medicamento,sobres,743,400,2026-12-04T16:33:00-06:00
+CAC-05,Presidencia municipal Huejutla de Reyes,130280001,21.139791,-98.419027,Toalla sanitaria,higiene,paquetes,171,96,2026-12-04T16:33:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Agua embotellada 1 L,agua,piezas,1112,592,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Arroz 1 kg,alimento,bolsas,187,98,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Botiquín de primeros auxilios,medicamento,kits,31,9,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Cloro 1 L,higiene,piezas,61,59,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Cobija,abrigo,piezas,116,118,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Colchoneta,abrigo,piezas,127,59,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Despensa básica,alimento,paquetes,272,78,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Frijol 1 kg,alimento,bolsas,144,98,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Fórmula infantil,alimento,latas,46,19,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Galletas,alimento,paquetes,479,148,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Garrafón de agua 20 L,agua,piezas,28,39,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Jabón de barra,higiene,piezas,337,148,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Kit de higiene personal,higiene,kits,87,78,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Lata de atún,alimento,piezas,548,197,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Leche UHT 1 L,alimento,piezas,185,118,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Linterna con pilas,otros,piezas,26,29,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Lona impermeable,otros,piezas,60,39,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Papel higiénico,higiene,rollos,271,296,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Paracetamol 500 mg,medicamento,cajas,97,49,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Pañal adulto,higiene,piezas,209,118,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Pañal infantil,higiene,piezas,438,394,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Repelente de mosquitos,medicamento,piezas,89,39,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Ropa (paquete),abrigo,paquetes,13,49,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Suero oral,medicamento,sobres,531,246,2026-12-04T16:41:00-06:00
+CAC-06,Bodega de Protección Civil Atlapexco,130110001,21.014835,-98.346891,Toalla sanitaria,higiene,paquetes,86,59,2026-12-04T16:41:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Agua embotellada 1 L,agua,piezas,,363,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Arroz 1 kg,alimento,bolsas,102,60,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Botiquín de primeros auxilios,medicamento,kits,10,6,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Cloro 1 L,higiene,piezas,76,36,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Cobija,abrigo,piezas,148,72,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Colchoneta,abrigo,piezas,,36,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Despensa básica,alimento,paquetes,46,48,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Frijol 1 kg,alimento,bolsas,208,60,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Fórmula infantil,alimento,latas,18,12,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Galletas,alimento,paquetes,249,90,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Garrafón de agua 20 L,agua,piezas,43,24,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Jabón de barra,higiene,piezas,282,90,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Kit de higiene personal,higiene,kits,160,48,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Lata de atún,alimento,piezas,85,121,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Leche UHT 1 L,alimento,piezas,28,72,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Linterna con pilas,otros,piezas,42,18,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Lona impermeable,otros,piezas,69,24,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Papel higiénico,higiene,rollos,153,181,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Paracetamol 500 mg,medicamento,cajas,0,30,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Pañal adulto,higiene,piezas,0,72,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Pañal infantil,higiene,piezas,453,242,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Repelente de mosquitos,medicamento,piezas,39,24,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Ropa (paquete),abrigo,paquetes,37,30,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Suero oral,medicamento,sobres,253,151,2026-12-04T17:39:00-06:00
+CAC-07,Bodega de Protección Civil Yahualica,130800001,20.950398,-98.384954,Toalla sanitaria,higiene,paquetes,43,36,2026-12-04T17:39:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Agua embotellada 1 L,agua,piezas,1508,453,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Arroz 1 kg,alimento,bolsas,63,75,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Botiquín de primeros auxilios,medicamento,kits,13,7,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Cloro 1 L,higiene,piezas,8,45,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Cobija,abrigo,piezas,88,90,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Colchoneta,abrigo,piezas,131,45,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Despensa básica,alimento,paquetes,215,60,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Frijol 1 kg,alimento,bolsas,70,75,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Fórmula infantil,alimento,latas,5,15,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Galletas,alimento,paquetes,124,113,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Garrafón de agua 20 L,agua,piezas,19,30,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Jabón de barra,higiene,piezas,10,113,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Kit de higiene personal,higiene,kits,117,60,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Lata de atún,alimento,piezas,544,151,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Leche UHT 1 L,alimento,piezas,200,90,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Linterna con pilas,otros,piezas,41,22,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Lona impermeable,otros,piezas,18,30,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Papel higiénico,higiene,rollos,310,226,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Paracetamol 500 mg,medicamento,cajas,57,37,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Pañal adulto,higiene,piezas,225,90,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Pañal infantil,higiene,piezas,330,302,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Repelente de mosquitos,medicamento,piezas,,30,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Ropa (paquete),abrigo,paquetes,72,37,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Suero oral,medicamento,sobres,338,188,2026-12-04T16:50:00-06:00
+CAC-08,Presidencia municipal San Felipe Orizatlán,130460001,21.169908,-98.605778,Toalla sanitaria,higiene,paquetes,131,45,2026-12-04T16:50:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Agua embotellada 1 L,agua,piezas,1491,523,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Arroz 1 kg,alimento,bolsas,147,87,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Botiquín de primeros auxilios,medicamento,kits,4,8,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Cloro 1 L,higiene,piezas,21,52,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Cobija,abrigo,piezas,232,104,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Colchoneta,abrigo,piezas,61,52,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Despensa básica,alimento,paquetes,191,69,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Frijol 1 kg,alimento,bolsas,102,87,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Fórmula infantil,alimento,latas,18,17,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Galletas,alimento,paquetes,383,130,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Garrafón de agua 20 L,agua,piezas,74,34,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Jabón de barra,higiene,piezas,71,130,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Kit de higiene personal,higiene,kits,4,69,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Lata de atún,alimento,piezas,135,174,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Leche UHT 1 L,alimento,piezas,253,104,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Linterna con pilas,otros,piezas,58,26,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Lona impermeable,otros,piezas,8,34,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Papel higiénico,higiene,rollos,685,261,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Paracetamol 500 mg,medicamento,cajas,147,43,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Pañal adulto,higiene,piezas,213,104,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Pañal infantil,higiene,piezas,35,348,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Repelente de mosquitos,medicamento,piezas,57,34,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Ropa (paquete),abrigo,paquetes,124,43,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Suero oral,medicamento,sobres,221,217,2026-12-04T17:30:00-06:00
+CAC-09,Presidencia municipal Tlanchinol,130730001,20.988134,-98.658144,Toalla sanitaria,higiene,paquetes,124,52,2026-12-04T17:30:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Agua embotellada 1 L,agua,piezas,373,561,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Arroz 1 kg,alimento,bolsas,48,93,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Botiquín de primeros auxilios,medicamento,kits,14,9,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Cloro 1 L,higiene,piezas,101,56,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Cobija,abrigo,piezas,120,112,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Colchoneta,abrigo,piezas,66,56,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Despensa básica,alimento,paquetes,91,74,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Frijol 1 kg,alimento,bolsas,277,93,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Fórmula infantil,alimento,latas,41,18,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Galletas,alimento,paquetes,439,140,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Garrafón de agua 20 L,agua,piezas,96,37,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Jabón de barra,higiene,piezas,101,140,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Kit de higiene personal,higiene,kits,160,74,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Lata de atún,alimento,piezas,128,187,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Leche UHT 1 L,alimento,piezas,188,112,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Linterna con pilas,otros,piezas,19,28,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Lona impermeable,otros,piezas,48,37,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Papel higiénico,higiene,rollos,729,280,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Paracetamol 500 mg,medicamento,cajas,37,46,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Pañal adulto,higiene,piezas,120,112,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Pañal infantil,higiene,piezas,965,374,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Repelente de mosquitos,medicamento,piezas,99,37,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Ropa (paquete),abrigo,paquetes,66,46,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Suero oral,medicamento,sobres,432,233,2026-12-04T16:32:00-06:00
+CAC-10,Presidencia municipal Xochiatipan,130780001,20.834607,-98.285395,Toalla sanitaria,higiene,paquetes,154,56,2026-12-04T16:32:00-06:00

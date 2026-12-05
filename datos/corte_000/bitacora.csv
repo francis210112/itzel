@@ -1,0 +1,1150 @@
+﻿tabla,llave,columna,valor_original,valor_nuevo,motivo
+albergues,ALB-007,tiene_agua,1,si,sí/no unificado
+albergues,ALB-012,tiene_agua,Sí,si,sí/no unificado
+albergues,ALB-020,tiene_agua,1,si,sí/no unificado
+albergues,ALB-001,tiene_sanitarios,SI,si,sí/no unificado
+albergues,ALB-006,tiene_sanitarios,SI,si,sí/no unificado
+albergues,ALB-017,tiene_sanitarios,1,si,sí/no unificado
+hogares,HOG-00057,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00159,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00217,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00242,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00323,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00325,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00373,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00383,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00431,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00432,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00475,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00500,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00565,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00605,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00758,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00769,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00871,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-00948,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-01048,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-01142,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-01208,latitud/longitud,,,REVISAR: sin coordenadas
+hogares,HOG-01313,latitud/longitud,,,REVISAR: sin coordenadas
+inventario_acopio,CAC-01|Arroz 1 kg,unidad,Bolsas,bolsas,unidad unificada
+inventario_acopio,CAC-01|Colchoneta,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-01|Despensa básica,unidad,paq,paquetes,unidad unificada
+inventario_acopio,CAC-02|Pañal adulto,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-02|Toalla sanitaria,unidad,Paquetes,paquetes,unidad unificada
+inventario_acopio,CAC-03|Agua embotellada 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-04|Cobija,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-04|Despensa básica,unidad,paq,paquetes,unidad unificada
+inventario_acopio,CAC-04|Lona impermeable,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-05|Lona impermeable,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-06|Frijol 1 kg,unidad,Bolsas,bolsas,unidad unificada
+inventario_acopio,CAC-06|Pañal infantil,unidad,Piezas,piezas,unidad unificada
+inventario_acopio,CAC-07|Leche UHT 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-08|Colchoneta,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-08|Leche UHT 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-09|Lona impermeable,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-09|Ropa (paquete),unidad,Paquetes,paquetes,unidad unificada
+inventario_acopio,CAC-10|Cloro 1 L,unidad,pz,piezas,unidad unificada
+inventario_acopio,CAC-10|Kit de higiene personal,unidad,kit,kits,unidad unificada
+inventario_acopio,CAC-10|Lata de atún,unidad,pzas,piezas,unidad unificada
+inventario_acopio,CAC-10|Pañal infantil,unidad,pzas,piezas,unidad unificada
+inventario_acopio,CAC-10|Toalla sanitaria,unidad,Paquetes,paquetes,unidad unificada
+lluvia_nivel_rios,EST-01|2026-12-04T13:00:00-06:00,precipitacion_mm,-999,,código de dato faltante / no válido
+lluvia_nivel_rios,EST-11|2026-12-04T04:00:00-06:00,precipitacion_mm,-999,,código de dato faltante / no válido
+lluvia_nivel_rios,EST-12|2026-12-04T03:00:00-06:00,precipitacion_mm,-999,,código de dato faltante / no válido
+lluvia_nivel_rios,EST-04|2026-12-04T13:00:00-06:00,nivel_rio_m,-999,,código de dato faltante / no válido
+lluvia_nivel_rios,EST-06|2026-12-03T21:00:00-06:00,nivel_rio_m,-999,,código de dato faltante / no válido
+localidades_afectadas,130270123,latitud/longitud,"-98.049858,20.490125","20.490125,-98.049858",coordenadas invertidas
+localidades_afectadas,130530067,latitud/longitud,"-98.095758,20.502765","20.502765,-98.095758",coordenadas invertidas
+localidades_afectadas,130800004,latitud/longitud,"-98.348801,20.909139","20.909139,-98.348801",coordenadas invertidas
+personas,PER-000073,nombre,TERESA,Teresa,nombre en mayúsculas/minúsculas
+personas,PER-000176,nombre,VALENTÍN,Valentín,nombre en mayúsculas/minúsculas
+personas,PER-000188,nombre,PABLO,Pablo,nombre en mayúsculas/minúsculas
+personas,PER-000213,nombre,SEBASTIÁN,Sebastián,nombre en mayúsculas/minúsculas
+personas,PER-000231,nombre,VICTORIA,Victoria,nombre en mayúsculas/minúsculas
+personas,PER-000245,nombre,VICTORIA,Victoria,nombre en mayúsculas/minúsculas
+personas,PER-000267,nombre,YOLANDA,Yolanda,nombre en mayúsculas/minúsculas
+personas,PER-000282,nombre,EFRAÍN,Efraín,nombre en mayúsculas/minúsculas
+personas,PER-000308,nombre,VALENTÍN,Valentín,nombre en mayúsculas/minúsculas
+personas,PER-000310,nombre,MARCELINO,Marcelino,nombre en mayúsculas/minúsculas
+personas,PER-000342,nombre,CITLALI,Citlali,nombre en mayúsculas/minúsculas
+personas,PER-000413,nombre,RICARDO,Ricardo,nombre en mayúsculas/minúsculas
+personas,PER-000496,nombre,PATRICIA,Patricia,nombre en mayúsculas/minúsculas
+personas,PER-000544,nombre,VICTORIA,Victoria,nombre en mayúsculas/minúsculas
+personas,PER-000580,nombre,IGNACIO,Ignacio,nombre en mayúsculas/minúsculas
+personas,PER-000587,nombre,GUADALUPE,Guadalupe,nombre en mayúsculas/minúsculas
+personas,PER-000606,nombre,LETICIA,Leticia,nombre en mayúsculas/minúsculas
+personas,PER-000612,nombre,GERARDO,Gerardo,nombre en mayúsculas/minúsculas
+personas,PER-000674,nombre,IRMA,Irma,nombre en mayúsculas/minúsculas
+personas,PER-000706,nombre,CARLOS,Carlos,nombre en mayúsculas/minúsculas
+personas,PER-000714,nombre,ANA,Ana,nombre en mayúsculas/minúsculas
+personas,PER-000784,nombre,FERNANDO,Fernando,nombre en mayúsculas/minúsculas
+personas,PER-000858,nombre,CITLALI,Citlali,nombre en mayúsculas/minúsculas
+personas,PER-000911,nombre,HÉCTOR,Héctor,nombre en mayúsculas/minúsculas
+personas,PER-000975,nombre,RAÚL,Raúl,nombre en mayúsculas/minúsculas
+personas,PER-001001,nombre,PAOLA,Paola,nombre en mayúsculas/minúsculas
+personas,PER-001016,nombre,ANGÉLICA,Angélica,nombre en mayúsculas/minúsculas
+personas,PER-001078,nombre,MARCELINO,Marcelino,nombre en mayúsculas/minúsculas
+personas,PER-001098,nombre,CLAUDIA,Claudia,nombre en mayúsculas/minúsculas
+personas,PER-001135,nombre,LEONARDO,Leonardo,nombre en mayúsculas/minúsculas
+personas,PER-001138,nombre,FELIPA,Felipa,nombre en mayúsculas/minúsculas
+personas,PER-001141,nombre,BERNARDO,Bernardo,nombre en mayúsculas/minúsculas
+personas,PER-001194,nombre,REGINA,Regina,nombre en mayúsculas/minúsculas
+personas,PER-001227,nombre,ARTURO,Arturo,nombre en mayúsculas/minúsculas
+personas,PER-001236,nombre,LORENA,Lorena,nombre en mayúsculas/minúsculas
+personas,PER-001264,nombre,XÓCHITL,Xóchitl,nombre en mayúsculas/minúsculas
+personas,PER-001316,nombre,TOMAS,Tomas,nombre en mayúsculas/minúsculas
+personas,PER-001373,nombre,BERNARDO,Bernardo,nombre en mayúsculas/minúsculas
+personas,PER-001505,nombre,GAEL,Gael,nombre en mayúsculas/minúsculas
+personas,PER-001698,nombre,YARETZI,Yaretzi,nombre en mayúsculas/minúsculas
+personas,PER-001777,nombre,EFRAÍN,Efraín,nombre en mayúsculas/minúsculas
+personas,PER-001848,nombre,REGINA,Regina,nombre en mayúsculas/minúsculas
+personas,PER-001998,nombre,ALEJANDRO,Alejandro,nombre en mayúsculas/minúsculas
+personas,PER-002043,nombre,ÓSCAR,Óscar,nombre en mayúsculas/minúsculas
+personas,PER-002106,nombre,HÉCTOR,Héctor,nombre en mayúsculas/minúsculas
+personas,PER-002213,nombre,ISABEL,Isabel,nombre en mayúsculas/minúsculas
+personas,PER-002347,nombre,SEBASTIÁN,Sebastián,nombre en mayúsculas/minúsculas
+personas,PER-002394,nombre,CITLALI,Citlali,nombre en mayúsculas/minúsculas
+personas,PER-002448,nombre,CITLALI,Citlali,nombre en mayúsculas/minúsculas
+personas,PER-002457,nombre,DIEGO,Diego,nombre en mayúsculas/minúsculas
+personas,PER-002517,nombre,FERNANDO,Fernando,nombre en mayúsculas/minúsculas
+personas,PER-002618,nombre,JOSEFINA,Josefina,nombre en mayúsculas/minúsculas
+personas,PER-002633,nombre,PABLO,Pablo,nombre en mayúsculas/minúsculas
+personas,PER-002685,nombre,ROBERTO,Roberto,nombre en mayúsculas/minúsculas
+personas,PER-002725,nombre,NICOLÁS,Nicolás,nombre en mayúsculas/minúsculas
+personas,PER-002793,nombre,JIMENA,Jimena,nombre en mayúsculas/minúsculas
+personas,PER-002835,nombre,ANA,Ana,nombre en mayúsculas/minúsculas
+personas,PER-002876,nombre,ISABEL,Isabel,nombre en mayúsculas/minúsculas
+personas,PER-002890,nombre,SEBASTIÁN,Sebastián,nombre en mayúsculas/minúsculas
+personas,PER-002959,nombre,ABIGAIL,Abigail,nombre en mayúsculas/minúsculas
+personas,PER-002986,nombre,ITZEL,Itzel,nombre en mayúsculas/minúsculas
+personas,PER-003032,nombre,FRANCISCA,Francisca,nombre en mayúsculas/minúsculas
+personas,PER-003301,nombre,RAMIRO,Ramiro,nombre en mayúsculas/minúsculas
+personas,PER-003346,nombre,ANDRÉS,Andrés,nombre en mayúsculas/minúsculas
+personas,PER-003421,nombre,FERNANDA,Fernanda,nombre en mayúsculas/minúsculas
+personas,PER-003580,nombre,JESÚS,Jesús,nombre en mayúsculas/minúsculas
+personas,PER-003648,nombre,TOMÁS,Tomás,nombre en mayúsculas/minúsculas
+personas,PER-003752,nombre,ANDREA,Andrea,nombre en mayúsculas/minúsculas
+personas,PER-003839,nombre,JOSEFINA,Josefina,nombre en mayúsculas/minúsculas
+personas,PER-003885,nombre,CATALINA,Catalina,nombre en mayúsculas/minúsculas
+personas,PER-004017,nombre,VALENTÍN,Valentín,nombre en mayúsculas/minúsculas
+personas,PER-004025,nombre,MARÍA,María,nombre en mayúsculas/minúsculas
+personas,PER-004027,nombre,GREGORIO,Gregorio,nombre en mayúsculas/minúsculas
+personas,PER-004071,nombre,GABRIELA,Gabriela,nombre en mayúsculas/minúsculas
+personas,PER-004090,nombre,ESTELA,Estela,nombre en mayúsculas/minúsculas
+personas,PER-004096,nombre,PAOLA,Paola,nombre en mayúsculas/minúsculas
+personas,PER-004148,nombre,ROSA,Rosa,nombre en mayúsculas/minúsculas
+personas,PER-004200,nombre,CARLOS,Carlos,nombre en mayúsculas/minúsculas
+personas,PER-004230,nombre,MARTHA,Martha,nombre en mayúsculas/minúsculas
+personas,PER-004238,nombre,JESÚS,Jesús,nombre en mayúsculas/minúsculas
+personas,PER-004247,nombre,CATALINA,Catalina,nombre en mayúsculas/minúsculas
+personas,PER-004257,nombre,ALEJANDRO,Alejandro,nombre en mayúsculas/minúsculas
+personas,PER-004283,nombre,SOCORRO,Socorro,nombre en mayúsculas/minúsculas
+personas,PER-004308,nombre,FRANCISCA,Francisca,nombre en mayúsculas/minúsculas
+personas,PER-004335,nombre,GABRIELA,Gabriela,nombre en mayúsculas/minúsculas
+personas,PER-004355,nombre,SOFÍA,Sofía,nombre en mayúsculas/minúsculas
+personas,PER-004358,nombre,RAMIRO,Ramiro,nombre en mayúsculas/minúsculas
+personas,PER-004430,nombre,RICARDO,Ricardo,nombre en mayúsculas/minúsculas
+personas,PER-004462,nombre,ANTONIO,Antonio,nombre en mayúsculas/minúsculas
+personas,PER-004563,nombre,ARACELI,Araceli,nombre en mayúsculas/minúsculas
+personas,PER-004566,nombre,GUADALUPE,Guadalupe,nombre en mayúsculas/minúsculas
+personas,PER-004577,nombre,JUAN,Juan,nombre en mayúsculas/minúsculas
+personas,PER-004610,nombre,ISABEL,Isabel,nombre en mayúsculas/minúsculas
+personas,PER-004867,nombre,ISIDRO,Isidro,nombre en mayúsculas/minúsculas
+personas,PER-004887,nombre,SILVIA,Silvia,nombre en mayúsculas/minúsculas
+personas,PER-004909,nombre,RICARDO,Ricardo,nombre en mayúsculas/minúsculas
+personas,PER-004978,nombre,ESPERANZA,Esperanza,nombre en mayúsculas/minúsculas
+personas,PER-005009,nombre,ADRIANA,Adriana,nombre en mayúsculas/minúsculas
+personas,PER-005120,nombre,ANGÉLICA,Angélica,nombre en mayúsculas/minúsculas
+personas,PER-000073,primer_apellido,MARGARITO,Margarito,nombre en mayúsculas/minúsculas
+personas,PER-000176,primer_apellido,GONZÁLEZ,González,nombre en mayúsculas/minúsculas
+personas,PER-000188,primer_apellido,VARGAS,Vargas,nombre en mayúsculas/minúsculas
+personas,PER-000213,primer_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-000231,primer_apellido,FLORES,Flores,nombre en mayúsculas/minúsculas
+personas,PER-000245,primer_apellido,MORALES,Morales,nombre en mayúsculas/minúsculas
+personas,PER-000267,primer_apellido,CASTILLO,Castillo,nombre en mayúsculas/minúsculas
+personas,PER-000282,primer_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-000308,primer_apellido,CHÁVEZ,Chávez,nombre en mayúsculas/minúsculas
+personas,PER-000310,primer_apellido,CHÁVEZ,Chávez,nombre en mayúsculas/minúsculas
+personas,PER-000342,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-000413,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-000496,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-000544,primer_apellido,DÍAZ,Díaz,nombre en mayúsculas/minúsculas
+personas,PER-000580,primer_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-000587,primer_apellido,MARGARITO,Margarito,nombre en mayúsculas/minúsculas
+personas,PER-000606,primer_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-000612,primer_apellido,VÁZQUEZ,Vázquez,nombre en mayúsculas/minúsculas
+personas,PER-000674,primer_apellido,RAMÍREZ,Ramírez,nombre en mayúsculas/minúsculas
+personas,PER-000706,primer_apellido,DOMÍNGUEZ,Domínguez,nombre en mayúsculas/minúsculas
+personas,PER-000714,primer_apellido,GUTIÉRREZ,Gutiérrez,nombre en mayúsculas/minúsculas
+personas,PER-000784,primer_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-000858,primer_apellido,GABINO,Gabino,nombre en mayúsculas/minúsculas
+personas,PER-000911,primer_apellido,GUTIÉRREZ,Gutiérrez,nombre en mayúsculas/minúsculas
+personas,PER-000975,primer_apellido,ORTIZ,Ortiz,nombre en mayúsculas/minúsculas
+personas,PER-001001,primer_apellido,GUTIÉRREZ,Gutiérrez,nombre en mayúsculas/minúsculas
+personas,PER-001016,primer_apellido,ROMERO,Romero,nombre en mayúsculas/minúsculas
+personas,PER-001078,primer_apellido,RODRÍGUEZ,Rodríguez,nombre en mayúsculas/minúsculas
+personas,PER-001098,primer_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-001135,primer_apellido,LARA,Lara,nombre en mayúsculas/minúsculas
+personas,PER-001138,primer_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-001141,primer_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-001194,primer_apellido,GÓMEZ,Gómez,nombre en mayúsculas/minúsculas
+personas,PER-001227,primer_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-001236,primer_apellido,DÍAZ,Díaz,nombre en mayúsculas/minúsculas
+personas,PER-001264,primer_apellido,LÓPEZ,López,nombre en mayúsculas/minúsculas
+personas,PER-001316,primer_apellido,ESCAMILLA,Escamilla,nombre en mayúsculas/minúsculas
+personas,PER-001373,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-001505,primer_apellido,GABINO,Gabino,nombre en mayúsculas/minúsculas
+personas,PER-001698,primer_apellido,RIVERA,Rivera,nombre en mayúsculas/minúsculas
+personas,PER-001777,primer_apellido,ORTIZ,Ortiz,nombre en mayúsculas/minúsculas
+personas,PER-001848,primer_apellido,GARCÍA,García,nombre en mayúsculas/minúsculas
+personas,PER-001998,primer_apellido,GÓMEZ,Gómez,nombre en mayúsculas/minúsculas
+personas,PER-002043,primer_apellido,MARTÍNEZ,Martínez,nombre en mayúsculas/minúsculas
+personas,PER-002106,primer_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-002213,primer_apellido,DÍAZ,Díaz,nombre en mayúsculas/minúsculas
+personas,PER-002347,primer_apellido,AUSTRIA,Austria,nombre en mayúsculas/minúsculas
+personas,PER-002394,primer_apellido,ANTONIO,Antonio,nombre en mayúsculas/minúsculas
+personas,PER-002448,primer_apellido,FLORES,Flores,nombre en mayúsculas/minúsculas
+personas,PER-002457,primer_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002517,primer_apellido,AZUARA,Azuara,nombre en mayúsculas/minúsculas
+personas,PER-002618,primer_apellido,ANTONIO,Antonio,nombre en mayúsculas/minúsculas
+personas,PER-002633,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-002685,primer_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002725,primer_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002793,primer_apellido,REYES,Reyes,nombre en mayúsculas/minúsculas
+personas,PER-002835,primer_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002876,primer_apellido,DOMÍNGUEZ,Domínguez,nombre en mayúsculas/minúsculas
+personas,PER-002890,primer_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002959,primer_apellido,AZUARA,Azuara,nombre en mayúsculas/minúsculas
+personas,PER-002986,primer_apellido,RODRÍGUEZ,Rodríguez,nombre en mayúsculas/minúsculas
+personas,PER-003032,primer_apellido,RIVERA,Rivera,nombre en mayúsculas/minúsculas
+personas,PER-003301,primer_apellido,JIMÉNEZ,Jiménez,nombre en mayúsculas/minúsculas
+personas,PER-003346,primer_apellido,MENDOZA,Mendoza,nombre en mayúsculas/minúsculas
+personas,PER-003421,primer_apellido,SIMÓN,Simón,nombre en mayúsculas/minúsculas
+personas,PER-003580,primer_apellido,GUTIÉRREZ,Gutiérrez,nombre en mayúsculas/minúsculas
+personas,PER-003648,primer_apellido,JIMÉNEZ,Jiménez,nombre en mayúsculas/minúsculas
+personas,PER-003752,primer_apellido,AZUARA,Azuara,nombre en mayúsculas/minúsculas
+personas,PER-003839,primer_apellido,JUÁREZ,Juárez,nombre en mayúsculas/minúsculas
+personas,PER-003885,primer_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-004017,primer_apellido,SIMÓN,Simón,nombre en mayúsculas/minúsculas
+personas,PER-004025,primer_apellido,VARGAS,Vargas,nombre en mayúsculas/minúsculas
+personas,PER-004027,primer_apellido,VARGAS,Vargas,nombre en mayúsculas/minúsculas
+personas,PER-004071,primer_apellido,AZUARA,Azuara,nombre en mayúsculas/minúsculas
+personas,PER-004090,primer_apellido,AZUARA,Azuara,nombre en mayúsculas/minúsculas
+personas,PER-004096,primer_apellido,ROMERO,Romero,nombre en mayúsculas/minúsculas
+personas,PER-004148,primer_apellido,REYES,Reyes,nombre en mayúsculas/minúsculas
+personas,PER-004200,primer_apellido,BAUTISTA,Bautista,nombre en mayúsculas/minúsculas
+personas,PER-004230,primer_apellido,ORTIZ,Ortiz,nombre en mayúsculas/minúsculas
+personas,PER-004238,primer_apellido,BADILLO,Badillo,nombre en mayúsculas/minúsculas
+personas,PER-004247,primer_apellido,PÉREZ,Pérez,nombre en mayúsculas/minúsculas
+personas,PER-004257,primer_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-004283,primer_apellido,GÓMEZ,Gómez,nombre en mayúsculas/minúsculas
+personas,PER-004308,primer_apellido,RODRÍGUEZ,Rodríguez,nombre en mayúsculas/minúsculas
+personas,PER-004335,primer_apellido,CHÁVEZ,Chávez,nombre en mayúsculas/minúsculas
+personas,PER-004355,primer_apellido,LÓPEZ,López,nombre en mayúsculas/minúsculas
+personas,PER-004358,primer_apellido,REYES,Reyes,nombre en mayúsculas/minúsculas
+personas,PER-004430,primer_apellido,BAUTISTA,Bautista,nombre en mayúsculas/minúsculas
+personas,PER-004462,primer_apellido,MENDOZA,Mendoza,nombre en mayúsculas/minúsculas
+personas,PER-004563,primer_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-004566,primer_apellido,FRANCISCO,Francisco,nombre en mayúsculas/minúsculas
+personas,PER-004577,primer_apellido,MARTÍNEZ,Martínez,nombre en mayúsculas/minúsculas
+personas,PER-004610,primer_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-004867,primer_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-004887,primer_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-004909,primer_apellido,JIMÉNEZ,Jiménez,nombre en mayúsculas/minúsculas
+personas,PER-004978,primer_apellido,RAMÍREZ,Ramírez,nombre en mayúsculas/minúsculas
+personas,PER-005009,primer_apellido,VÁZQUEZ,Vázquez,nombre en mayúsculas/minúsculas
+personas,PER-005120,primer_apellido,REYES,Reyes,nombre en mayúsculas/minúsculas
+personas,PER-000073,segundo_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-000176,segundo_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-000188,segundo_apellido,LICONA,Licona,nombre en mayúsculas/minúsculas
+personas,PER-000213,segundo_apellido,PÉREZ,Pérez,nombre en mayúsculas/minúsculas
+personas,PER-000231,segundo_apellido,RODRÍGUEZ,Rodríguez,nombre en mayúsculas/minúsculas
+personas,PER-000245,segundo_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-000267,segundo_apellido,ALDANA,Aldana,nombre en mayúsculas/minúsculas
+personas,PER-000282,segundo_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-000308,segundo_apellido,MENDOZA,Mendoza,nombre en mayúsculas/minúsculas
+personas,PER-000310,segundo_apellido,ORTIZ,Ortiz,nombre en mayúsculas/minúsculas
+personas,PER-000342,segundo_apellido,RODRÍGUEZ,Rodríguez,nombre en mayúsculas/minúsculas
+personas,PER-000413,segundo_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-000496,segundo_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-000544,segundo_apellido,GUTIÉRREZ,Gutiérrez,nombre en mayúsculas/minúsculas
+personas,PER-000580,segundo_apellido,ALDANA,Aldana,nombre en mayúsculas/minúsculas
+personas,PER-000587,segundo_apellido,RAMÍREZ,Ramírez,nombre en mayúsculas/minúsculas
+personas,PER-000606,segundo_apellido,MENDOZA,Mendoza,nombre en mayúsculas/minúsculas
+personas,PER-000612,segundo_apellido,VÁZQUEZ,Vázquez,nombre en mayúsculas/minúsculas
+personas,PER-000674,segundo_apellido,DOMÍNGUEZ,Domínguez,nombre en mayúsculas/minúsculas
+personas,PER-000706,segundo_apellido,TORRES,Torres,nombre en mayúsculas/minúsculas
+personas,PER-000714,segundo_apellido,FLORES,Flores,nombre en mayúsculas/minúsculas
+personas,PER-000784,segundo_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-000858,segundo_apellido,MONROY,Monroy,nombre en mayúsculas/minúsculas
+personas,PER-000911,segundo_apellido,ORTIZ,Ortiz,nombre en mayúsculas/minúsculas
+personas,PER-000975,segundo_apellido,DÍAZ,Díaz,nombre en mayúsculas/minúsculas
+personas,PER-001001,segundo_apellido,VARGAS,Vargas,nombre en mayúsculas/minúsculas
+personas,PER-001016,segundo_apellido,RODRÍGUEZ,Rodríguez,nombre en mayúsculas/minúsculas
+personas,PER-001078,segundo_apellido,CHÁVEZ,Chávez,nombre en mayúsculas/minúsculas
+personas,PER-001098,segundo_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-001135,segundo_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-001138,segundo_apellido,MARGARITO,Margarito,nombre en mayúsculas/minúsculas
+personas,PER-001141,segundo_apellido,RUIZ,Ruiz,nombre en mayúsculas/minúsculas
+personas,PER-001194,segundo_apellido,ALDANA,Aldana,nombre en mayúsculas/minúsculas
+personas,PER-001227,segundo_apellido,ALDANA,Aldana,nombre en mayúsculas/minúsculas
+personas,PER-001236,segundo_apellido,RAMÍREZ,Ramírez,nombre en mayúsculas/minúsculas
+personas,PER-001264,segundo_apellido,MENDOZA,Mendoza,nombre en mayúsculas/minúsculas
+personas,PER-001316,segundo_apellido,TORRES,Torres,nombre en mayúsculas/minúsculas
+personas,PER-001373,segundo_apellido,RIVERA,Rivera,nombre en mayúsculas/minúsculas
+personas,PER-001505,segundo_apellido,ORTIZ,Ortiz,nombre en mayúsculas/minúsculas
+personas,PER-001698,segundo_apellido,GUTIÉRREZ,Gutiérrez,nombre en mayúsculas/minúsculas
+personas,PER-001777,segundo_apellido,VARGAS,Vargas,nombre en mayúsculas/minúsculas
+personas,PER-001848,segundo_apellido,GÓMEZ,Gómez,nombre en mayúsculas/minúsculas
+personas,PER-001998,segundo_apellido,TORRES,Torres,nombre en mayúsculas/minúsculas
+personas,PER-002043,segundo_apellido,CASTILLO,Castillo,nombre en mayúsculas/minúsculas
+personas,PER-002106,segundo_apellido,ROMERO,Romero,nombre en mayúsculas/minúsculas
+personas,PER-002213,segundo_apellido,ROMERO,Romero,nombre en mayúsculas/minúsculas
+personas,PER-002347,segundo_apellido,ANTONIO,Antonio,nombre en mayúsculas/minúsculas
+personas,PER-002394,segundo_apellido,AUSTRIA,Austria,nombre en mayúsculas/minúsculas
+personas,PER-002448,segundo_apellido,RAMÍREZ,Ramírez,nombre en mayúsculas/minúsculas
+personas,PER-002457,segundo_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002517,segundo_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002618,segundo_apellido,SIMÓN,Simón,nombre en mayúsculas/minúsculas
+personas,PER-002633,segundo_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-002685,segundo_apellido,RAMOS,Ramos,nombre en mayúsculas/minúsculas
+personas,PER-002725,segundo_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-002793,segundo_apellido,AUSTRIA,Austria,nombre en mayúsculas/minúsculas
+personas,PER-002835,segundo_apellido,AUSTRIA,Austria,nombre en mayúsculas/minúsculas
+personas,PER-002876,segundo_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-002890,segundo_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-002959,segundo_apellido,ROMERO,Romero,nombre en mayúsculas/minúsculas
+personas,PER-002986,segundo_apellido,SIMÓN,Simón,nombre en mayúsculas/minúsculas
+personas,PER-003032,segundo_apellido,RIVERA,Rivera,nombre en mayúsculas/minúsculas
+personas,PER-003301,segundo_apellido,FÉLIX,Félix,nombre en mayúsculas/minúsculas
+personas,PER-003346,segundo_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-003421,segundo_apellido,MORALES,Morales,nombre en mayúsculas/minúsculas
+personas,PER-003580,segundo_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-003648,segundo_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-003752,segundo_apellido,MARTÍNEZ,Martínez,nombre en mayúsculas/minúsculas
+personas,PER-003839,segundo_apellido,LARA,Lara,nombre en mayúsculas/minúsculas
+personas,PER-003885,segundo_apellido,TORRES,Torres,nombre en mayúsculas/minúsculas
+personas,PER-004017,segundo_apellido,DOMÍNGUEZ,Domínguez,nombre en mayúsculas/minúsculas
+personas,PER-004025,segundo_apellido,LARA,Lara,nombre en mayúsculas/minúsculas
+personas,PER-004027,segundo_apellido,LARA,Lara,nombre en mayúsculas/minúsculas
+personas,PER-004071,segundo_apellido,REYES,Reyes,nombre en mayúsculas/minúsculas
+personas,PER-004090,segundo_apellido,MORALES,Morales,nombre en mayúsculas/minúsculas
+personas,PER-004096,segundo_apellido,DOMÍNGUEZ,Domínguez,nombre en mayúsculas/minúsculas
+personas,PER-004148,segundo_apellido,GONZÁLEZ,González,nombre en mayúsculas/minúsculas
+personas,PER-004200,segundo_apellido,CRUZ,Cruz,nombre en mayúsculas/minúsculas
+personas,PER-004230,segundo_apellido,LÓPEZ,López,nombre en mayúsculas/minúsculas
+personas,PER-004238,segundo_apellido,JIMÉNEZ,Jiménez,nombre en mayúsculas/minúsculas
+personas,PER-004247,segundo_apellido,AGUILAR,Aguilar,nombre en mayúsculas/minúsculas
+personas,PER-004257,segundo_apellido,SIMÓN,Simón,nombre en mayúsculas/minúsculas
+personas,PER-004283,segundo_apellido,MENDOZA,Mendoza,nombre en mayúsculas/minúsculas
+personas,PER-004308,segundo_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-004335,segundo_apellido,AUSTRIA,Austria,nombre en mayúsculas/minúsculas
+personas,PER-004355,segundo_apellido,HERNÁNDEZ,Hernández,nombre en mayúsculas/minúsculas
+personas,PER-004358,segundo_apellido,LÓPEZ,López,nombre en mayúsculas/minúsculas
+personas,PER-004430,segundo_apellido,DÍAZ,Díaz,nombre en mayúsculas/minúsculas
+personas,PER-004462,segundo_apellido,BAUTISTA,Bautista,nombre en mayúsculas/minúsculas
+personas,PER-004563,segundo_apellido,AUSTRIA,Austria,nombre en mayúsculas/minúsculas
+personas,PER-004566,segundo_apellido,SÁNCHEZ,Sánchez,nombre en mayúsculas/minúsculas
+personas,PER-004577,segundo_apellido,RAMÍREZ,Ramírez,nombre en mayúsculas/minúsculas
+personas,PER-004610,segundo_apellido,BAUTISTA,Bautista,nombre en mayúsculas/minúsculas
+personas,PER-004867,segundo_apellido,JIMÉNEZ,Jiménez,nombre en mayúsculas/minúsculas
+personas,PER-004887,segundo_apellido,VÁZQUEZ,Vázquez,nombre en mayúsculas/minúsculas
+personas,PER-004909,segundo_apellido,SANTIAGO,Santiago,nombre en mayúsculas/minúsculas
+personas,PER-004978,segundo_apellido,DÍAZ,Díaz,nombre en mayúsculas/minúsculas
+personas,PER-005009,segundo_apellido,BAUTISTA,Bautista,nombre en mayúsculas/minúsculas
+personas,PER-005120,segundo_apellido,JIMÉNEZ,Jiménez,nombre en mayúsculas/minúsculas
+personas,PER-000006,sexo,masc,H,sexo unificado (H/M)
+personas,PER-000011,sexo,F,M,sexo unificado (H/M)
+personas,PER-000019,sexo,masc,H,sexo unificado (H/M)
+personas,PER-000034,sexo,F,M,sexo unificado (H/M)
+personas,PER-000047,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000061,sexo,h,H,sexo unificado (H/M)
+personas,PER-000077,sexo,F,M,sexo unificado (H/M)
+personas,PER-000103,sexo,F,M,sexo unificado (H/M)
+personas,PER-000120,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000121,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000216,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-000230,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000232,sexo,F,M,sexo unificado (H/M)
+personas,PER-000315,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000318,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000326,sexo,F,M,sexo unificado (H/M)
+personas,PER-000335,sexo,masc,H,sexo unificado (H/M)
+personas,PER-000378,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000431,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000452,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000453,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-000455,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-000509,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-000524,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000558,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-000562,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000575,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-000576,sexo,F,M,sexo unificado (H/M)
+personas,PER-000707,sexo,F,M,sexo unificado (H/M)
+personas,PER-000709,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000769,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000794,sexo,h,H,sexo unificado (H/M)
+personas,PER-000831,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-000832,sexo,h,H,sexo unificado (H/M)
+personas,PER-000866,sexo,masc,H,sexo unificado (H/M)
+personas,PER-000901,sexo,F,M,sexo unificado (H/M)
+personas,PER-000945,sexo,F,M,sexo unificado (H/M)
+personas,PER-000973,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-000982,sexo,F,M,sexo unificado (H/M)
+personas,PER-000993,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-001040,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-001067,sexo,F,M,sexo unificado (H/M)
+personas,PER-001078,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-001105,sexo,h,H,sexo unificado (H/M)
+personas,PER-001107,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-001166,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-001264,sexo,F,M,sexo unificado (H/M)
+personas,PER-001303,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-001306,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001319,sexo,F,M,sexo unificado (H/M)
+personas,PER-001327,sexo,h,H,sexo unificado (H/M)
+personas,PER-001376,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001391,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001407,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-001431,sexo,F,M,sexo unificado (H/M)
+personas,PER-001458,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-001468,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001494,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-001529,sexo,h,H,sexo unificado (H/M)
+personas,PER-001531,sexo,F,M,sexo unificado (H/M)
+personas,PER-001549,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-001608,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001686,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-001692,sexo,F,M,sexo unificado (H/M)
+personas,PER-001711,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001712,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001717,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-001757,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-001766,sexo,F,M,sexo unificado (H/M)
+personas,PER-001768,sexo,masc,H,sexo unificado (H/M)
+personas,PER-001788,sexo,F,M,sexo unificado (H/M)
+personas,PER-001806,sexo,h,H,sexo unificado (H/M)
+personas,PER-001866,sexo,F,M,sexo unificado (H/M)
+personas,PER-001923,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-002000,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002021,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002035,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-002054,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002070,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002080,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002094,sexo,F,M,sexo unificado (H/M)
+personas,PER-002104,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002105,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002106,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-002119,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002146,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-002176,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002191,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-002199,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002202,sexo,F,M,sexo unificado (H/M)
+personas,PER-002208,sexo,h,H,sexo unificado (H/M)
+personas,PER-002247,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002290,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002302,sexo,h,H,sexo unificado (H/M)
+personas,PER-002325,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-002357,sexo,F,M,sexo unificado (H/M)
+personas,PER-002407,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002416,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002434,sexo,h,H,sexo unificado (H/M)
+personas,PER-002487,sexo,F,M,sexo unificado (H/M)
+personas,PER-002538,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002560,sexo,h,H,sexo unificado (H/M)
+personas,PER-002578,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002604,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002672,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002684,sexo,F,M,sexo unificado (H/M)
+personas,PER-002733,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002747,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002787,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-002802,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002831,sexo,h,H,sexo unificado (H/M)
+personas,PER-002833,sexo,F,M,sexo unificado (H/M)
+personas,PER-002837,sexo,F,M,sexo unificado (H/M)
+personas,PER-002857,sexo,F,M,sexo unificado (H/M)
+personas,PER-002874,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002876,sexo,F,M,sexo unificado (H/M)
+personas,PER-002896,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-002916,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-002929,sexo,masc,H,sexo unificado (H/M)
+personas,PER-002961,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003052,sexo,F,M,sexo unificado (H/M)
+personas,PER-003053,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003084,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003115,sexo,h,H,sexo unificado (H/M)
+personas,PER-003116,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003163,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003167,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003183,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003296,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003299,sexo,h,H,sexo unificado (H/M)
+personas,PER-003302,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003316,sexo,h,H,sexo unificado (H/M)
+personas,PER-003367,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003370,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003402,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-003432,sexo,F,M,sexo unificado (H/M)
+personas,PER-003433,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003438,sexo,F,M,sexo unificado (H/M)
+personas,PER-003454,sexo,h,H,sexo unificado (H/M)
+personas,PER-003457,sexo,F,M,sexo unificado (H/M)
+personas,PER-003482,sexo,F,M,sexo unificado (H/M)
+personas,PER-003490,sexo,F,M,sexo unificado (H/M)
+personas,PER-003497,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003512,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003514,sexo,h,H,sexo unificado (H/M)
+personas,PER-003531,sexo,F,M,sexo unificado (H/M)
+personas,PER-003540,sexo,F,M,sexo unificado (H/M)
+personas,PER-003559,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003574,sexo,masc,H,sexo unificado (H/M)
+personas,PER-003633,sexo,masc,H,sexo unificado (H/M)
+personas,PER-003665,sexo,h,H,sexo unificado (H/M)
+personas,PER-003666,sexo,F,M,sexo unificado (H/M)
+personas,PER-003688,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-003718,sexo,h,H,sexo unificado (H/M)
+personas,PER-003719,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003933,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-003941,sexo,F,M,sexo unificado (H/M)
+personas,PER-003952,sexo,F,M,sexo unificado (H/M)
+personas,PER-003986,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004015,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004020,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004036,sexo,masc,H,sexo unificado (H/M)
+personas,PER-004070,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004099,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004106,sexo,masc,H,sexo unificado (H/M)
+personas,PER-004109,sexo,F,M,sexo unificado (H/M)
+personas,PER-004168,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004173,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004179,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004206,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004223,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004228,sexo,masc,H,sexo unificado (H/M)
+personas,PER-004238,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004243,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004246,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004268,sexo,h,H,sexo unificado (H/M)
+personas,PER-004286,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004304,sexo,F,M,sexo unificado (H/M)
+personas,PER-004308,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004321,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004372,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004378,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004387,sexo,F,M,sexo unificado (H/M)
+personas,PER-004447,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004453,sexo,h,H,sexo unificado (H/M)
+personas,PER-004477,sexo,masc,H,sexo unificado (H/M)
+personas,PER-004552,sexo,F,M,sexo unificado (H/M)
+personas,PER-004559,sexo,h,H,sexo unificado (H/M)
+personas,PER-004561,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-004571,sexo,F,M,sexo unificado (H/M)
+personas,PER-004582,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004664,sexo,F,M,sexo unificado (H/M)
+personas,PER-004682,sexo,F,M,sexo unificado (H/M)
+personas,PER-004695,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004735,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004739,sexo,h,H,sexo unificado (H/M)
+personas,PER-004770,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004774,sexo,F,M,sexo unificado (H/M)
+personas,PER-004870,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004877,sexo,masc,H,sexo unificado (H/M)
+personas,PER-004878,sexo,h,H,sexo unificado (H/M)
+personas,PER-004879,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004917,sexo,F,M,sexo unificado (H/M)
+personas,PER-004922,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004939,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-004951,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-004996,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-005025,sexo,Mujer,M,sexo unificado (H/M)
+personas,PER-005028,sexo,h,H,sexo unificado (H/M)
+personas,PER-005043,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005054,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-005062,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005075,sexo,masc,H,sexo unificado (H/M)
+personas,PER-005082,sexo,mujer,M,sexo unificado (H/M)
+personas,PER-005094,sexo,h,H,sexo unificado (H/M)
+personas,PER-005097,sexo,Hombre,H,sexo unificado (H/M)
+personas,PER-005105,sexo,masc,H,sexo unificado (H/M)
+personas,PER-000016,edad,40 años,40,formato numérico
+personas,PER-000094,edad,32 años,32,formato numérico
+personas,PER-000131,edad,55 años,55,formato numérico
+personas,PER-000169,edad,33 años,33,formato numérico
+personas,PER-000269,edad,48 años,48,formato numérico
+personas,PER-000412,edad,1 años,1,formato numérico
+personas,PER-000476,edad,6 años,6,formato numérico
+personas,PER-000492,edad,41 años,41,formato numérico
+personas,PER-000497,edad,42 años,42,formato numérico
+personas,PER-000583,edad,29 años,29,formato numérico
+personas,PER-000672,edad,25 años,25,formato numérico
+personas,PER-000742,edad,5 años,5,formato numérico
+personas,PER-000873,edad,9 años,9,formato numérico
+personas,PER-000935,edad,3 años,3,formato numérico
+personas,PER-001013,edad,25 años,25,formato numérico
+personas,PER-001086,edad,29 años,29,formato numérico
+personas,PER-001088,edad,24 años,24,formato numérico
+personas,PER-001118,edad,7 años,7,formato numérico
+personas,PER-001202,edad,35 años,35,formato numérico
+personas,PER-001307,edad,42 años,42,formato numérico
+personas,PER-001369,edad,13 años,13,formato numérico
+personas,PER-001397,edad,5 años,5,formato numérico
+personas,PER-001592,edad,5 años,5,formato numérico
+personas,PER-001646,edad,9 años,9,formato numérico
+personas,PER-001726,edad,29 años,29,formato numérico
+personas,PER-001749,edad,4 años,4,formato numérico
+personas,PER-001762,edad,46 años,46,formato numérico
+personas,PER-001813,edad,7 años,7,formato numérico
+personas,PER-001816,edad,7 años,7,formato numérico
+personas,PER-001848,edad,18 años,18,formato numérico
+personas,PER-002113,edad,3 años,3,formato numérico
+personas,PER-002125,edad,64 años,64,formato numérico
+personas,PER-002378,edad,1 años,1,formato numérico
+personas,PER-002556,edad,53 años,53,formato numérico
+personas,PER-002666,edad,2 años,2,formato numérico
+personas,PER-002798,edad,45 años,45,formato numérico
+personas,PER-002826,edad,12 años,12,formato numérico
+personas,PER-002957,edad,3 años,3,formato numérico
+personas,PER-003022,edad,13 años,13,formato numérico
+personas,PER-003083,edad,40 años,40,formato numérico
+personas,PER-003122,edad,45 años,45,formato numérico
+personas,PER-003555,edad,64 años,64,formato numérico
+personas,PER-003602,edad,6 años,6,formato numérico
+personas,PER-003829,edad,43 años,43,formato numérico
+personas,PER-004021,edad,23 años,23,formato numérico
+personas,PER-004069,edad,43 años,43,formato numérico
+personas,PER-004216,edad,22 años,22,formato numérico
+personas,PER-004406,edad,61 años,61,formato numérico
+personas,PER-004474,edad,22 años,22,formato numérico
+personas,PER-004560,edad,33 años,33,formato numérico
+personas,PER-004604,edad,5 años,5,formato numérico
+personas,PER-004815,edad,9 años,9,formato numérico
+personas,PER-004841,edad,22 años,22,formato numérico
+personas,PER-004848,edad,5 años,5,formato numérico
+personas,PER-004947,edad,9 años,9,formato numérico
+personas,PER-004994,edad,0 años,0,formato numérico
+personas,PER-005033,edad,38 años,38,formato numérico
+personas,PER-005100,edad,51 años,51,formato numérico
+reportes_ciudadanos,REP-000032,fecha_hora_reporte,03/12/2026 14:43,2026-12-03T14:43:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000067,fecha_hora_reporte,03/12/2026 15:10,2026-12-03T15:10:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000117,fecha_hora_reporte,03/12/2026 16:03,2026-12-03T16:03:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000171,fecha_hora_reporte,03/12/2026 16:53,2026-12-03T16:53:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000193,fecha_hora_reporte,03/12/2026 17:13,2026-12-03T17:13:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000218,fecha_hora_reporte,03/12/2026 17:27,2026-12-03T17:27:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000252,fecha_hora_reporte,03/12/2026 17:55,2026-12-03T17:55:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000331,fecha_hora_reporte,03/12/2026 19:02,2026-12-03T19:02:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000492,fecha_hora_reporte,03/12/2026 21:03,2026-12-03T21:03:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000495,fecha_hora_reporte,03/12/2026 21:05,2026-12-03T21:05:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000525,fecha_hora_reporte,03/12/2026 21:29,2026-12-03T21:29:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000672,fecha_hora_reporte,03/12/2026 23:02,2026-12-03T23:02:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000721,fecha_hora_reporte,03/12/2026 23:36,2026-12-03T23:36:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000840,fecha_hora_reporte,04/12/2026 00:52,2026-12-04T00:52:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000859,fecha_hora_reporte,04/12/2026 01:07,2026-12-04T01:07:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000931,fecha_hora_reporte,04/12/2026 02:16,2026-12-04T02:16:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000992,fecha_hora_reporte,04/12/2026 03:34,2026-12-04T03:34:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001036,fecha_hora_reporte,04/12/2026 04:31,2026-12-04T04:31:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001118,fecha_hora_reporte,04/12/2026 06:21,2026-12-04T06:21:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001154,fecha_hora_reporte,04/12/2026 06:53,2026-12-04T06:53:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001162,fecha_hora_reporte,04/12/2026 06:57,2026-12-04T06:57:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001187,fecha_hora_reporte,04/12/2026 07:23,2026-12-04T07:23:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001289,fecha_hora_reporte,04/12/2026 09:39,2026-12-04T09:39:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001377,fecha_hora_reporte,04/12/2026 12:01,2026-12-04T12:01:00-06:00,formato de fecha
+reportes_ciudadanos,REP-001501,fecha_hora_reporte,04/12/2026 16:12,2026-12-04T16:12:00-06:00,formato de fecha
+reportes_ciudadanos,REP-000005,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000008,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000018,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000023,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000037,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000046,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000054,latitud/longitud,"-98.396506,21.149609","21.149609,-98.396506",coordenadas invertidas
+reportes_ciudadanos,REP-000072,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000079,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000091,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000122,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000136,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000143,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000146,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000173,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000192,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000214,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000215,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000216,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000240,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000249,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000284,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000297,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000300,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000308,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000312,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000332,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000336,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000342,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000348,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000361,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000369,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000388,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000401,latitud/longitud,"-98.424218,20.908639","20.908639,-98.424218",coordenadas invertidas
+reportes_ciudadanos,REP-000423,latitud/longitud,"-98.571514,20.987616","20.987616,-98.571514",coordenadas invertidas
+reportes_ciudadanos,REP-000430,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000435,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000436,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000486,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000496,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000498,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000503,latitud/longitud,"-98.40074,20.914034","20.914034,-98.40074",coordenadas invertidas
+reportes_ciudadanos,REP-000509,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000523,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000543,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000547,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000552,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000571,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000599,latitud/longitud,"-98.423385,21.137127","21.137127,-98.423385",coordenadas invertidas
+reportes_ciudadanos,REP-000618,latitud/longitud,"-98.215802,20.315957","20.315957,-98.215802",coordenadas invertidas
+reportes_ciudadanos,REP-000625,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000651,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000653,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000663,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000667,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000681,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000685,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000693,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000695,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000708,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000712,latitud/longitud,"-98.607407,21.043963","21.043963,-98.607407",coordenadas invertidas
+reportes_ciudadanos,REP-000723,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000737,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000740,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000742,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000825,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000882,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000903,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000913,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000938,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000969,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000971,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000983,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-000990,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001032,latitud/longitud,"-98.420487,20.858659","20.858659,-98.420487",coordenadas invertidas
+reportes_ciudadanos,REP-001047,latitud/longitud,"-98.09681,20.498028","20.498028,-98.09681",coordenadas invertidas
+reportes_ciudadanos,REP-001052,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001073,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001081,latitud/longitud,"-98.233649,20.334057","20.334057,-98.233649",coordenadas invertidas
+reportes_ciudadanos,REP-001087,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001090,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001099,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001110,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001133,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001135,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001137,latitud/longitud,"-98.203784,20.395843","20.395843,-98.203784",coordenadas invertidas
+reportes_ciudadanos,REP-001142,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001175,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001214,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001218,latitud/longitud,"-98.607908,21.03761","21.03761,-98.607908",coordenadas invertidas
+reportes_ciudadanos,REP-001254,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001275,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001302,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001309,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001310,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001328,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001333,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001339,latitud/longitud,"-98.361319,20.331186","20.331186,-98.361319",coordenadas invertidas
+reportes_ciudadanos,REP-001369,latitud/longitud,"-98.215078,20.312602","20.312602,-98.215078",coordenadas invertidas
+reportes_ciudadanos,REP-001385,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001406,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001414,latitud/longitud,"-98.118497,20.353594","20.353594,-98.118497",coordenadas invertidas
+reportes_ciudadanos,REP-001426,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001445,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001457,latitud/longitud,"-98.359911,20.366895","20.366895,-98.359911",coordenadas invertidas
+reportes_ciudadanos,REP-001467,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001494,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001499,latitud/longitud,,,REVISAR: sin coordenadas
+reportes_ciudadanos,REP-001501,latitud/longitud,,,REVISAR: sin coordenadas
+localidades_afectadas,130270123,municipio,HUEHUETLA,Huehuetla,nombre de municipio unificado
+localidades_afectadas,130280135,municipio,HUEJUTLA DE REYES,Huejutla de Reyes,nombre de municipio unificado
+localidades_afectadas,130460005,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+localidades_afectadas,130460006,municipio,SAN FELIPE ORIZATLÁN,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000004,municipio,atlapexco,Atlapexco,nombre de municipio unificado
+reportes_ciudadanos,REP-000041,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000079,municipio,yahualica,Yahualica,nombre de municipio unificado
+reportes_ciudadanos,REP-000167,municipio,san felipe orizatlán,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000175,municipio,agua blanca de iturbide,Agua Blanca de Iturbide,nombre de municipio unificado
+reportes_ciudadanos,REP-000187,municipio,huehuetla,Huehuetla,nombre de municipio unificado
+reportes_ciudadanos,REP-000214,municipio,san felipe orizatlán,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000222,municipio,huehuetla,Huehuetla,nombre de municipio unificado
+reportes_ciudadanos,REP-000248,municipio,agua blanca de iturbide,Agua Blanca de Iturbide,nombre de municipio unificado
+reportes_ciudadanos,REP-000327,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-000350,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000389,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-000424,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-000428,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-000433,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000441,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-000446,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-000470,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-000509,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-000538,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-000567,municipio,yahualica,Yahualica,nombre de municipio unificado
+reportes_ciudadanos,REP-000580,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-000634,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-000655,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000673,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-000699,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-000703,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-000750,municipio,huehuetla,Huehuetla,nombre de municipio unificado
+reportes_ciudadanos,REP-000767,municipio,san felipe orizatlán,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000771,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-000778,municipio,yahualica,Yahualica,nombre de municipio unificado
+reportes_ciudadanos,REP-000848,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-000861,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-000885,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-000895,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000917,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-000934,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-000940,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-000993,municipio,san felipe orizatlán,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001022,municipio,san felipe orizatlán,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001033,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-001042,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-001077,municipio,agua blanca de iturbide,Agua Blanca de Iturbide,nombre de municipio unificado
+reportes_ciudadanos,REP-001105,municipio,huehuetla,Huehuetla,nombre de municipio unificado
+reportes_ciudadanos,REP-001110,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001174,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001177,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001263,municipio,atlapexco,Atlapexco,nombre de municipio unificado
+reportes_ciudadanos,REP-001273,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001295,municipio,huejutla de reyes,Huejutla de Reyes,nombre de municipio unificado
+reportes_ciudadanos,REP-001307,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001318,municipio,san bartolo tutotepec,San Bartolo Tutotepec,nombre de municipio unificado
+reportes_ciudadanos,REP-001328,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001332,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-001362,municipio,tenango de doria,Tenango de Doria,nombre de municipio unificado
+reportes_ciudadanos,REP-001422,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-001429,municipio,agua blanca de iturbide,Agua Blanca de Iturbide,nombre de municipio unificado
+reportes_ciudadanos,REP-001431,municipio,San Felipe Orizatlan,San Felipe Orizatlán,nombre de municipio unificado
+reportes_ciudadanos,REP-001437,municipio,tlanchinol,Tlanchinol,nombre de municipio unificado
+reportes_ciudadanos,REP-001513,municipio,xochiatipan,Xochiatipan,nombre de municipio unificado
+reportes_ciudadanos,REP-001531,municipio,yahualica,Yahualica,nombre de municipio unificado
+personas,PER-000216,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-000646,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-000836,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001085,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001183,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001316,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001480,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001601,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001698,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-001940,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002029,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002078,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002326,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002460,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002712,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-002880,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003710,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003821,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003834,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003860,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-003915,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004005,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004341,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004404,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004422,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004632,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004660,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004741,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004798,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-004950,id_hogar,,,REVISAR: persona sin hogar asignado
+personas,PER-000179,nombre,Itzel,Itzel,REVISAR: posible persona duplicada
+personas,PER-000311,nombre,Santiago,Santiago,REVISAR: posible persona duplicada
+personas,PER-000330,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-000353,nombre,Manuel,Manuel,REVISAR: posible persona duplicada
+personas,PER-000487,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-000489,nombre,Elena,Elena,REVISAR: posible persona duplicada
+personas,PER-000590,nombre,Mateo,Mateo,REVISAR: posible persona duplicada
+personas,PER-000594,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+personas,PER-000646,nombre,Itzel,Itzel,REVISAR: posible persona duplicada
+personas,PER-000839,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-000849,nombre,Felipa,Felipa,REVISAR: posible persona duplicada
+personas,PER-000879,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-000886,nombre,Irma,Irma,REVISAR: posible persona duplicada
+personas,PER-001541,nombre,Martha,Martha,REVISAR: posible persona duplicada
+personas,PER-001601,nombre,Regina,Regina,REVISAR: posible persona duplicada
+personas,PER-001612,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-001698,nombre,Yaretzi,Yaretzi,REVISAR: posible persona duplicada
+personas,PER-001826,nombre,Felipa,Felipa,REVISAR: posible persona duplicada
+personas,PER-002116,nombre,Regina,Regina,REVISAR: posible persona duplicada
+personas,PER-002134,nombre,Pablo,Pablo,REVISAR: posible persona duplicada
+personas,PER-002197,nombre,Manuel,Manuel,REVISAR: posible persona duplicada
+personas,PER-002326,nombre,Faustino,Faustino,REVISAR: posible persona duplicada
+personas,PER-002460,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+personas,PER-002587,nombre,Brenda,Brenda,REVISAR: posible persona duplicada
+personas,PER-002712,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-002889,nombre,Sebastián,Sebastián,REVISAR: posible persona duplicada
+personas,PER-002890,nombre,Sebastián,Sebastián,REVISAR: posible persona duplicada
+personas,PER-002978,nombre,Irma,Irma,REVISAR: posible persona duplicada
+personas,PER-003417,nombre,Martha,Martha,REVISAR: posible persona duplicada
+personas,PER-003834,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-003904,nombre,Faustino,Faustino,REVISAR: posible persona duplicada
+personas,PER-003915,nombre,Brenda,Brenda,REVISAR: posible persona duplicada
+personas,PER-004190,nombre,Francisca,Francisca,REVISAR: posible persona duplicada
+personas,PER-004318,nombre,Santiago,Santiago,REVISAR: posible persona duplicada
+personas,PER-004404,nombre,Pablo,Pablo,REVISAR: posible persona duplicada
+personas,PER-004632,nombre,Pablo,Pablo,REVISAR: posible persona duplicada
+personas,PER-004660,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-004715,nombre,Yaretzi,Yaretzi,REVISAR: posible persona duplicada
+personas,PER-004741,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+personas,PER-004798,nombre,Leticia,Leticia,REVISAR: posible persona duplicada
+personas,PER-004803,nombre,Mateo,Mateo,REVISAR: posible persona duplicada
+personas,PER-004984,nombre,Elena,Elena,REVISAR: posible persona duplicada
+personas,PER-004991,nombre,Socorro,Socorro,REVISAR: posible persona duplicada
+albergues,ALB-001,ocupacion_actual,22,22,REVISAR: en personas.csv se cuentan 23
+albergues,ALB-002,ocupacion_actual,90,90,REVISAR: en personas.csv se cuentan 93
+albergues,ALB-003,ocupacion_actual,52,52,REVISAR: en personas.csv se cuentan 54
+albergues,ALB-004,ocupacion_actual,83,83,REVISAR: en personas.csv se cuentan 87
+albergues,ALB-006,ocupacion_actual,133,133,REVISAR: en personas.csv se cuentan 135
+albergues,ALB-007,ocupacion_actual,91,91,REVISAR: en personas.csv se cuentan 93
+albergues,ALB-008,ocupacion_actual,12,12,REVISAR: en personas.csv se cuentan 13
+albergues,ALB-009,ocupacion_actual,41,41,REVISAR: en personas.csv se cuentan 42
+albergues,ALB-010,ocupacion_actual,41,41,REVISAR: en personas.csv se cuentan 42
+albergues,ALB-012,ocupacion_actual,95,95,REVISAR: en personas.csv se cuentan 97
+albergues,ALB-014,ocupacion_actual,71,71,REVISAR: en personas.csv se cuentan 72
+albergues,ALB-016,ocupacion_actual,21,21,REVISAR: en personas.csv se cuentan 22
+albergues,ALB-018,ocupacion_actual,45,45,REVISAR: en personas.csv se cuentan 46
+albergues,ALB-021,ocupacion_actual,44,44,REVISAR: en personas.csv se cuentan 45
+hogares,HOG-00079,integrantes,7,7,REVISAR: en personas.csv se cuentan 8
+hogares,HOG-00090,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-00311,integrantes,3,3,REVISAR: en personas.csv se cuentan 4
+hogares,HOG-00317,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-00425,integrantes,7,7,REVISAR: en personas.csv se cuentan 8
+hogares,HOG-00464,integrantes,4,4,REVISAR: en personas.csv se cuentan 5
+hogares,HOG-00474,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-00759,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-00786,integrantes,4,4,REVISAR: en personas.csv se cuentan 5
+hogares,HOG-00877,integrantes,3,3,REVISAR: en personas.csv se cuentan 4
+hogares,HOG-00941,integrantes,5,5,REVISAR: en personas.csv se cuentan 6
+hogares,HOG-00945,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-01081,integrantes,3,3,REVISAR: en personas.csv se cuentan 4
+hogares,HOG-01116,integrantes,5,5,REVISAR: en personas.csv se cuentan 6
+hogares,HOG-01236,integrantes,6,6,REVISAR: en personas.csv se cuentan 7
+hogares,HOG-01285,integrantes,4,4,REVISAR: en personas.csv se cuentan 5
+inventario_acopio,CAC-01|Cobija,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-01|Fórmula infantil,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-02|Arroz 1 kg,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-05|Lona impermeable,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-07|Agua embotellada 1 L,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-07|Colchoneta,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+inventario_acopio,CAC-08|Repelente de mosquitos,cantidad_disponible,,,REVISAR: sin dato (NO significa cero)
+reportes_ciudadanos,REP-000210,descripcion,"Se está moviendo la tierra en la ladera, se escuchan crujidos","Se está moviendo la tierra en la ladera, se escuchan crujidos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001089,descripcion,Árboles caídos bloquean la brecha,Árboles caídos bloquean la brecha,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000069,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000126,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000099,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000011,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001159,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000646,descripcion,"Hay animales muertos en el río, piden retirarlos","Hay animales muertos en el río, piden retirarlos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000919,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000766,descripcion,"Hay niños con fiebre y diarrea, no tenemos suero","Hay niños con fiebre y diarrea, no tenemos suero",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000262,descripcion,"Hay 2 heridos leves en la comunidad, no hay médico","Hay 2 heridos leves en la comunidad, no hay médico",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000189,descripcion,"Persona herida por deslave, necesita ambulancia","Persona herida por deslave, necesita ambulancia",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000242,descripcion,"Se acabaron los víveres, piden despensas para 60 personas","Se acabaron los víveres, piden despensas para 60 personas",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000296,descripcion,"Se cayó una pared de la casa, la familia está en casa de un vecino","Se cayó una pared de la casa, la familia está en casa de un vecino",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000310,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000347,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000349,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001133,descripcion,Se llevó el río 2 casas en la orilla,Se llevó el río 2 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000131,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000428,descripcion,"La casa quedó llena de lodo, perdimos todo","La casa quedó llena de lodo, perdimos todo",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000433,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001025,descripcion,"Señor con golpe en la cabeza, lo sacamos del lodo, sigue consciente","Señor con golpe en la cabeza, lo sacamos del lodo, sigue consciente",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000753,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000037,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000584,descripcion,"Ya no hay agua potable en la comunidad, somos como 37 familias","Ya no hay agua potable en la comunidad, somos como 37 familias",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000476,descripcion,Se fue la luz en toda la comunidad,Se fue la luz en toda la comunidad,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000479,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000472,descripcion,"Paola Ortiz no contesta el teléfono desde anoche, por favor ayuden a buscarlo/a","Paola Ortiz no contesta el teléfono desde anoche, por favor ayuden a buscarlo/a",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000519,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000531,descripcion,"La casa se está llenando de agua, somos 13, queremos ir al albergue","La casa se está llenando de agua, somos 13, queremos ir al albergue",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001444,descripcion,"La casa se está llenando de agua, somos 13, queremos ir al albergue","La casa se está llenando de agua, somos 13, queremos ir al albergue",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000616,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000626,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000650,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000651,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000819,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000693,descripcion,"Calles inundadas, el agua llega a la rodilla","Calles inundadas, el agua llega a la rodilla",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000844,descripcion,"Ya no hay agua potable en la comunidad, somos como 43 familias","Ya no hay agua potable en la comunidad, somos como 43 familias",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000707,descripcion,"La casa se está llenando de agua, somos 2, queremos ir al albergue","La casa se está llenando de agua, somos 2, queremos ir al albergue",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000424,descripcion,Se llevó el río 2 casas en la orilla,Se llevó el río 2 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000800,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000885,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001020,descripcion,"Hay animales muertos en el río, piden retirarlos","Hay animales muertos en el río, piden retirarlos",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000907,descripcion,Árboles caídos bloquean la brecha,Árboles caídos bloquean la brecha,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000743,descripcion,Árboles caídos bloquean la brecha,Árboles caídos bloquean la brecha,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000950,descripcion,"Se cayó el puente del arroyo, la comunidad quedó incomunicada","Se cayó el puente del arroyo, la comunidad quedó incomunicada",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000995,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001018,descripcion,"Derrumbe tapó el camino a la comunidad, no pasan carros","Derrumbe tapó el camino a la comunidad, no pasan carros",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001104,descripcion,Persona diabética sin insulina desde ayer,Persona diabética sin insulina desde ayer,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000960,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000434,descripcion,"Hay 5 personas que no pueden salir de su casa, el río ya rodeó la vivienda","Hay 5 personas que no pueden salir de su casa, el río ya rodeó la vivienda",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001156,descripcion,Se llevó el río 5 casas en la orilla,Se llevó el río 5 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001342,descripcion,"Se acabaron los víveres, piden despensas para 26 personas","Se acabaron los víveres, piden despensas para 26 personas",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000405,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000561,descripcion,"Hay niños con fiebre y diarrea, no tenemos suero","Hay niños con fiebre y diarrea, no tenemos suero",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001195,descripcion,Necesitamos comida y leche para bebés,Necesitamos comida y leche para bebés,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001196,descripcion,"Grietas grandes en la casa después del deslave, nos da miedo entrar","Grietas grandes en la casa después del deslave, nos da miedo entrar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001032,descripcion,"Necesitamos garrafones de agua, hay niños pequeños","Necesitamos garrafones de agua, hay niños pequeños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001263,descripcion,"Deslave cerca de la escuela, hay piedras en el camino","Deslave cerca de la escuela, hay piedras en el camino",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001275,descripcion,"Necesitamos garrafones de agua, hay niños pequeños","Necesitamos garrafones de agua, hay niños pequeños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001280,descripcion,"Se contaminó el pozo, necesitamos agua para tomar","Se contaminó el pozo, necesitamos agua para tomar",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000574,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001381,descripcion,Se llevó el río 3 casas en la orilla,Se llevó el río 3 casas en la orilla,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001469,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000610,descripcion,"Hay niños con fiebre y diarrea, no tenemos suero","Hay niños con fiebre y diarrea, no tenemos suero",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000297,descripcion,"Ya no hay agua potable en la comunidad, somos como 35 familias","Ya no hay agua potable en la comunidad, somos como 35 familias",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000107,descripcion,"Las tiendas están cerradas, no hay comida para los niños","Las tiendas están cerradas, no hay comida para los niños",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000312,descripcion,"Calles inundadas, el agua llega a la rodilla","Calles inundadas, el agua llega a la rodilla",REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-001514,descripcion,El agua ya llegó a la plaza principal,El agua ya llegó a la plaza principal,REVISAR: posible reporte duplicado (<=30 min)
+reportes_ciudadanos,REP-000002,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000006,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000010,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000074,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000078,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000088,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000115,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000124,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000138,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000139,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000148,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000156,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000175,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000181,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000191,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000212,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000223,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000240,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000241,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000253,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000265,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000276,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000242,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000282,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000285,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000286,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000292,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000314,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000319,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000333,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000341,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000365,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000371,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000379,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000386,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000399,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000407,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000417,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000418,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000435,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000450,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000462,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000753,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000037,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000470,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000476,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000478,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000485,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000490,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000528,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000538,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000544,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000556,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000566,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000616,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000585,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000590,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000591,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000594,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000599,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000606,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000607,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000628,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000644,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000663,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000675,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000676,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000678,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000679,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000691,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000694,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000697,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000702,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000704,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000705,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000708,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000722,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000740,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000742,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000777,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000805,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000812,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000816,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000821,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000829,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000854,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000856,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000863,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000869,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000878,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000890,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000898,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000904,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000911,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000948,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000959,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000979,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000983,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-000993,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001003,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001006,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001011,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001012,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001016,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001018,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001024,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001075,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001104,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001109,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001139,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001146,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001150,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001183,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001184,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001186,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001239,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001255,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001260,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001294,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001298,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001321,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001325,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001326,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001340,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001341,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001349,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001374,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001397,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001399,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001401,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001402,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001411,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001425,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001448,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001454,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001486,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001488,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001523,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001534,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001536,prioridad,,,REVISAR: sin prioridad
+reportes_ciudadanos,REP-001545,prioridad,,,REVISAR: sin prioridad

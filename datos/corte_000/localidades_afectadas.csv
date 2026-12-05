@@ -1,0 +1,101 @@
+﻿clave_localidad,clave_municipio,municipio,localidad,region,latitud,longitud,altitud_m,poblacion_censo_2020,viviendas_censo_2020,es_cabecera,nivel_afectacion,tipo_afectacion_principal,incomunicada,poblacion_afectada_estimada,fecha_hora_actualizacion
+130040001,13004,Agua Blanca de Iturbide,Agua Blanca de Iturbide,Sierra Otomí-Tepehua,20.349504,-98.356386,2183,2325,951,si,bajo,crecida_de_rio,no,186,2026-12-04T17:15:00-06:00
+130040002,13004,Agua Blanca de Iturbide,Ejido de Agua Blanca (Cerro Alto),Sierra Otomí-Tepehua,20.324817,-98.372453,2162,644,249,no,critico,deslave,no,547,2026-12-04T17:20:00-06:00
+130040003,13004,Agua Blanca de Iturbide,Ejido de Calabazas,Sierra Otomí-Tepehua,20.340939,-98.397186,2201,429,191,no,alto,crecida_de_rio,no,236,2026-12-04T14:30:00-06:00
+130040004,13004,Agua Blanca de Iturbide,Calabazas Primera Sección,Sierra Otomí-Tepehua,20.348225,-98.370661,2180,560,217,no,alto,crecida_de_rio,no,308,2026-12-04T14:43:00-06:00
+130040008,13004,Agua Blanca de Iturbide,Chichicaxtle,Sierra Otomí-Tepehua,20.369503,-98.375156,2211,719,307,no,medio,crecida_de_rio,no,180,2026-12-04T16:15:00-06:00
+130040015,13004,Agua Blanca de Iturbide,Plan Grande,Sierra Otomí-Tepehua,20.389629,-98.373544,1973,57,47,no,bajo,deslave,no,5,2026-12-04T17:24:00-06:00
+130040016,13004,Agua Blanca de Iturbide,Potrero de Monroy,Sierra Otomí-Tepehua,20.392478,-98.384317,1766,119,53,no,medio,deslave,si,30,2026-12-04T17:25:00-06:00
+130040017,13004,Agua Blanca de Iturbide,El Remudadero,Sierra Otomí-Tepehua,20.363735,-98.36094,2323,204,75,no,alto,crecida_de_rio,no,112,2026-12-04T17:18:00-06:00
+130040022,13004,Agua Blanca de Iturbide,San Pedrito,Sierra Otomí-Tepehua,20.381817,-98.33281,1804,186,70,no,critico,inundacion,no,158,2026-12-04T15:02:00-06:00
+130040025,13004,Agua Blanca de Iturbide,Sabanillas,Sierra Otomí-Tepehua,20.3321,-98.360648,2155,260,89,no,alto,inundacion,no,143,2026-12-04T17:30:00-06:00
+130110001,13011,Atlapexco,Atlapexco,Huasteca,21.017114,-98.348187,158,2960,1042,si,medio,inundacion,no,740,2026-12-04T14:52:00-06:00
+130110002,13011,Atlapexco,Achiquihuixtla,Huasteca,20.982277,-98.366393,361,899,247,no,medio,inundacion,no,225,2026-12-04T14:04:00-06:00
+130110004,13011,Atlapexco,Atlajco,Huasteca,20.988982,-98.391982,250,267,93,no,medio,inundacion,no,67,2026-12-04T17:37:00-06:00
+130110005,13011,Atlapexco,Atlaltipa Mirador,Huasteca,21.043571,-98.401308,206,492,173,no,alto,crecida_de_rio,no,271,2026-12-04T15:24:00-06:00
+130110006,13011,Atlapexco,Atlaltipa Huitzotlaco,Huasteca,21.038619,-98.371854,178,383,118,no,bajo,deslave,no,31,2026-12-04T16:19:00-06:00
+130110018,13011,Atlapexco,Ixtacuayo,Huasteca,21.05981,-98.390239,378,165,43,no,alto,crecida_de_rio,no,91,2026-12-04T15:21:00-06:00
+130110019,13011,Atlapexco,Itzócal,Huasteca,21.014982,-98.394452,309,1113,426,no,medio,inundacion,no,278,2026-12-04T15:54:00-06:00
+130110030,13011,Atlapexco,Los Naranjos,Huasteca,21.08055,-98.327278,117,106,45,no,medio,deslave,no,26,2026-12-04T16:14:00-06:00
+130110032,13011,Atlapexco,Tecacahuaco,Huasteca,20.941487,-98.339092,326,1257,426,no,bajo,inundacion,no,101,2026-12-04T16:11:00-06:00
+130110036,13011,Atlapexco,Tenexco II,Huasteca,21.065401,-98.350938,262,537,186,no,medio,inundacion,no,134,2026-12-04T15:42:00-06:00
+130270001,13027,Huehuetla,Huehuetla,Sierra Otomí-Tepehua,20.460306,-98.078424,424,2993,935,si,bajo,deslave,no,239,2026-12-04T15:06:00-06:00
+130270016,13027,Huehuetla,La Esperanza Número Dos,Sierra Otomí-Tepehua,20.624451,-98.081005,265,56,18,no,medio,crecida_de_rio,no,14,2026-12-04T16:59:00-06:00
+130270020,13027,Huehuetla,Juntas Chicas,Sierra Otomí-Tepehua,20.574282,-98.030924,296,722,346,no,medio,deslave,no,180,2026-12-04T15:36:00-06:00
+130270030,13027,Huehuetla,El Plan del Recreo,Sierra Otomí-Tepehua,20.458707,-98.080489,448,125,53,no,critico,deslave,no,106,2026-12-04T17:52:00-06:00
+130270031,13027,Huehuetla,Poza Grande,Sierra Otomí-Tepehua,20.631277,-98.041878,318,126,49,no,bajo,inundacion,no,10,2026-12-04T17:20:00-06:00
+130270036,13027,Huehuetla,San Esteban,Sierra Otomí-Tepehua,20.544394,-98.060144,771,1645,629,no,critico,crecida_de_rio,no,1398,2026-12-04T16:28:00-06:00
+130270077,13027,Huehuetla,La Cruz,Sierra Otomí-Tepehua,20.411021,-98.144249,973,213,64,no,critico,deslave,si,181,2026-12-04T17:25:00-06:00
+130270079,13027,Huehuetla,Dos Caminos,Sierra Otomí-Tepehua,20.425025,-98.081687,869,284,125,no,medio,deslave,no,71,2026-12-04T15:10:00-06:00
+130270090,13027,Huehuetla,Cantarranas,Sierra Otomí-Tepehua,20.439954,-98.072508,861,382,134,no,medio,deslave,no,96,2026-12-04T14:27:00-06:00
+130270123,13027,Huehuetla,Los Naranjos,Sierra Otomí-Tepehua,20.490125,-98.049858,932,105,37,no,medio,crecida_de_rio,no,26,2026-12-04T16:22:00-06:00
+130280001,13028,Huejutla de Reyes,Huejutla de Reyes,Huasteca,21.139212,-98.420595,141,44311,15338,si,medio,inundacion,no,11078,2026-12-04T15:11:00-06:00
+130280014,13028,Huejutla de Reyes,Ateixco,Huasteca,21.163733,-98.485186,143,348,179,no,medio,crecida_de_rio,no,87,2026-12-04T16:48:00-06:00
+130280052,13028,Huejutla de Reyes,Huitzacháhuatl,Huasteca,21.117536,-98.349779,158,739,247,no,medio,crecida_de_rio,si,185,2026-12-04T17:25:00-06:00
+130280053,13028,Huejutla de Reyes,Huitzquilititla,Huasteca,21.114235,-98.454293,204,386,137,no,medio,inundacion,no,96,2026-12-04T17:44:00-06:00
+130280108,13028,Huejutla de Reyes,Acayahual,Huasteca,21.060863,-98.533632,416,235,68,no,bajo,crecida_de_rio,no,19,2026-12-04T16:19:00-06:00
+130280114,13028,Huejutla de Reyes,Achichípil,Huasteca,21.210323,-98.507281,93,196,55,no,bajo,inundacion,no,16,2026-12-04T15:35:00-06:00
+130280135,13028,Huejutla de Reyes,Xiloco,Huasteca,21.12004,-98.474905,338,235,75,no,bajo,crecida_de_rio,no,19,2026-12-04T16:52:00-06:00
+130280155,13028,Huejutla de Reyes,Amoyahual,Huasteca,21.090506,-98.530178,731,53,13,no,medio,deslave,no,13,2026-12-04T14:44:00-06:00
+130280206,13028,Huejutla de Reyes,Todos por Hidalgo,Huasteca,21.153173,-98.388516,114,538,203,no,critico,deslave,si,457,2026-12-04T17:25:00-06:00
+130280260,13028,Huejutla de Reyes,Niños Héroes,Huasteca,21.135991,-98.390106,159,126,48,no,medio,inundacion,si,32,2026-12-04T17:25:00-06:00
+130460001,13046,San Felipe Orizatlán,San Felipe Orizatlán,Huasteca,21.170944,-98.607815,175,7037,2376,si,alto,deslave,no,3870,2026-12-04T15:36:00-06:00
+130460005,13046,San Felipe Orizatlán,Ahuehuetitla,Huasteca,21.163283,-98.572878,206,140,38,no,bajo,crecida_de_rio,no,11,2026-12-04T14:20:00-06:00
+130460006,13046,San Felipe Orizatlán,Ahuaixpa,Huasteca,21.141116,-98.575238,220,189,45,no,medio,inundacion,si,47,2026-12-04T17:25:00-06:00
+130460044,13046,San Felipe Orizatlán,Las Piedras (Micrópolis Ecológica las Piedras),Huasteca,21.358687,-98.501561,82,799,343,no,alto,inundacion,no,439,2026-12-04T16:09:00-06:00
+130460048,13046,San Felipe Orizatlán,Potejámel,Huasteca,21.257385,-98.595648,144,368,159,no,critico,inundacion,si,313,2026-12-04T17:25:00-06:00
+130460050,13046,San Felipe Orizatlán,Los Sabinos,Huasteca,21.250863,-98.538161,101,52,28,no,critico,inundacion,no,44,2026-12-04T16:40:00-06:00
+130460097,13046,San Felipe Orizatlán,Zapote Abajo,Huasteca,21.204635,-98.538502,147,287,68,no,bajo,inundacion,no,23,2026-12-04T17:37:00-06:00
+130460108,13046,San Felipe Orizatlán,Zapotitla,Huasteca,21.176751,-98.56371,165,83,21,no,bajo,inundacion,no,7,2026-12-04T15:01:00-06:00
+130460115,13046,San Felipe Orizatlán,La Cruz,Huasteca,21.202668,-98.563587,179,122,45,no,bajo,inundacion,no,10,2026-12-04T15:51:00-06:00
+130460124,13046,San Felipe Orizatlán,Tetlama Grande,Huasteca,21.184081,-98.539692,126,98,26,no,alto,inundacion,no,54,2026-12-04T15:26:00-06:00
+130530001,13053,San Bartolo Tutotepec,San Bartolo Tutotepec,Sierra Otomí-Tepehua,20.399143,-98.20206,1019,2764,990,si,alto,deslave,no,1520,2026-12-04T14:36:00-06:00
+130530007,13053,San Bartolo Tutotepec,El Banco,Sierra Otomí-Tepehua,20.377921,-98.300064,1880,48,41,no,medio,crecida_de_rio,no,12,2026-12-04T16:50:00-06:00
+130530009,13053,San Bartolo Tutotepec,Calintla,Sierra Otomí-Tepehua,20.386312,-98.208162,916,374,156,no,alto,crecida_de_rio,no,206,2026-12-04T14:40:00-06:00
+130530037,13053,San Bartolo Tutotepec,El Mavodo,Sierra Otomí-Tepehua,20.417988,-98.198902,1242,369,139,no,medio,crecida_de_rio,no,92,2026-12-04T16:14:00-06:00
+130530046,13053,San Bartolo Tutotepec,El Nanjo,Sierra Otomí-Tepehua,20.52351,-98.078665,800,58,24,no,alto,deslave,no,32,2026-12-04T16:11:00-06:00
+130530067,13053,San Bartolo Tutotepec,San Andrés,Sierra Otomí-Tepehua,20.502765,-98.095758,1261,1015,426,no,alto,deslave,no,558,2026-12-04T16:45:00-06:00
+130530091,13053,San Bartolo Tutotepec,Xuchitlán,Sierra Otomí-Tepehua,20.450161,-98.253154,1431,417,176,no,alto,deslave,no,229,2026-12-04T16:19:00-06:00
+130530147,13053,San Bartolo Tutotepec,El Piñal,Sierra Otomí-Tepehua,20.522305,-98.179688,559,84,22,no,bajo,inundacion,no,7,2026-12-04T16:38:00-06:00
+130530149,13053,San Bartolo Tutotepec,La Ventilla,Sierra Otomí-Tepehua,20.405806,-98.263536,1870,44,17,no,bajo,inundacion,no,4,2026-12-04T14:21:00-06:00
+130530169,13053,San Bartolo Tutotepec,San Gabriel,Sierra Otomí-Tepehua,20.425198,-98.175931,1194,86,23,no,bajo,deslave,no,7,2026-12-04T14:52:00-06:00
+130600001,13060,Tenango de Doria,Tenango de Doria,Sierra Otomí-Tepehua,20.338056,-98.226729,1641,2614,1009,si,alto,deslave,no,1438,2026-12-04T14:58:00-06:00
+130600005,13060,Tenango de Doria,El Casiu,Sierra Otomí-Tepehua,20.372853,-98.227842,1181,235,80,no,critico,crecida_de_rio,no,200,2026-12-04T15:59:00-06:00
+130600023,13060,Tenango de Doria,El Nanthe,Sierra Otomí-Tepehua,20.346056,-98.184457,1894,445,137,no,medio,deslave,si,111,2026-12-04T17:25:00-06:00
+130600034,13060,Tenango de Doria,San Nicolás,Sierra Otomí-Tepehua,20.321519,-98.18749,1731,1322,509,no,medio,deslave,si,330,2026-12-04T17:25:00-06:00
+130600036,13060,Tenango de Doria,Santa María Temaxcalapa,Sierra Otomí-Tepehua,20.380306,-98.198441,1023,588,190,no,alto,crecida_de_rio,si,323,2026-12-04T17:25:00-06:00
+130600037,13060,Tenango de Doria,Santa Mónica,Sierra Otomí-Tepehua,20.307548,-98.218881,1696,1381,456,no,critico,crecida_de_rio,no,1174,2026-12-04T17:41:00-06:00
+130600040,13060,Tenango de Doria,El Texme,Sierra Otomí-Tepehua,20.340212,-98.260946,1444,303,113,no,medio,deslave,no,76,2026-12-04T17:55:00-06:00
+130600049,13060,Tenango de Doria,El Lindero,Sierra Otomí-Tepehua,20.359167,-98.115556,1498,110,49,no,alto,deslave,si,61,2026-12-04T17:25:00-06:00
+130600061,13060,Tenango de Doria,San José [Colonia],Sierra Otomí-Tepehua,20.336772,-98.23008,1606,945,360,no,alto,inundacion,no,520,2026-12-04T17:44:00-06:00
+130600062,13060,Tenango de Doria,La Loma,Sierra Otomí-Tepehua,20.342222,-98.2275,1646,215,60,no,alto,crecida_de_rio,no,118,2026-12-04T15:50:00-06:00
+130730001,13073,Tlanchinol,Tlanchinol,Huasteca,20.989346,-98.660284,1541,6117,2181,si,medio,inundacion,no,1529,2026-12-04T14:59:00-06:00
+130730011,13073,Tlanchinol,Cuatlimax,Huasteca,21.097192,-98.662221,624,671,269,no,medio,inundacion,no,168,2026-12-04T16:20:00-06:00
+130730022,13073,Tlanchinol,Ixtlapala,Huasteca,21.018657,-98.722937,858,736,214,no,alto,crecida_de_rio,no,405,2026-12-04T14:41:00-06:00
+130730023,13073,Tlanchinol,Jalpa,Huasteca,21.109597,-98.713074,226,1156,335,no,alto,inundacion,no,636,2026-12-04T17:55:00-06:00
+130730025,13073,Tlanchinol,Olotla,Huasteca,20.979822,-98.56706,1171,1393,314,no,critico,inundacion,si,1184,2026-12-04T17:25:00-06:00
+130730028,13073,Tlanchinol,Pilcuatla,Huasteca,20.950781,-98.550601,433,466,161,no,alto,inundacion,si,256,2026-12-04T17:25:00-06:00
+130730033,13073,Tlanchinol,San Cristóbal,Huasteca,20.956066,-98.661371,1243,898,281,no,critico,inundacion,no,763,2026-12-04T16:05:00-06:00
+130730038,13073,Tlanchinol,Santa María Catzotipan (Santa María Tepetzintla),Huasteca,21.041589,-98.612471,843,2552,615,no,medio,deslave,no,638,2026-12-04T15:27:00-06:00
+130730040,13073,Tlanchinol,Temango,Huasteca,21.131474,-98.691058,753,1056,433,no,medio,crecida_de_rio,no,264,2026-12-04T17:02:00-06:00
+130730131,13073,Tlanchinol,Barrio Nuevo,Huasteca,21.051009,-98.72538,700,196,59,no,medio,crecida_de_rio,no,49,2026-12-04T16:16:00-06:00
+130780001,13078,Xochiatipan,Xochiatipan,Huasteca,20.835483,-98.284531,648,1593,508,si,alto,inundacion,no,876,2026-12-04T14:58:00-06:00
+130780014,13078,Xochiatipan,Ixtaczoquico,Huasteca,20.910533,-98.264901,446,864,297,no,bajo,crecida_de_rio,no,69,2026-12-04T14:28:00-06:00
+130780017,13078,Xochiatipan,Ohuatipa,Huasteca,20.892526,-98.26208,363,2305,603,no,medio,crecida_de_rio,no,576,2026-12-04T16:17:00-06:00
+130780018,13078,Xochiatipan,Pachiquitla,Huasteca,20.846495,-98.333653,672,1156,380,no,medio,inundacion,no,289,2026-12-04T14:06:00-06:00
+130780020,13078,Xochiatipan,Pocantla,Huasteca,20.843761,-98.311758,447,598,158,no,medio,crecida_de_rio,no,150,2026-12-04T14:20:00-06:00
+130780022,13078,Xochiatipan,Santiago II,Huasteca,20.845745,-98.268337,542,513,145,no,medio,crecida_de_rio,no,128,2026-12-04T17:07:00-06:00
+130780028,13078,Xochiatipan,Xocotitla,Huasteca,20.812074,-98.295922,538,605,183,no,critico,inundacion,si,514,2026-12-04T17:25:00-06:00
+130780033,13078,Xochiatipan,Nuevo Acatepec (Mezcalapa),Huasteca,20.927369,-98.293358,223,180,53,no,bajo,inundacion,no,14,2026-12-04T17:19:00-06:00
+130780041,13078,Xochiatipan,Hueyajtetl,Huasteca,20.807986,-98.242667,399,130,43,no,bajo,crecida_de_rio,no,10,2026-12-04T17:40:00-06:00
+130780048,13078,Xochiatipan,San Miguel,Huasteca,20.862036,-98.294822,378,324,84,no,bajo,inundacion,no,26,2026-12-04T15:39:00-06:00
+130800001,13080,Yahualica,Yahualica,Huasteca,20.951649,-98.382867,677,1389,545,si,bajo,inundacion,no,111,2026-12-04T15:16:00-06:00
+130800002,13080,Yahualica,Aguacatitla,Huasteca,20.861519,-98.428707,807,520,178,no,alto,crecida_de_rio,si,286,2026-12-04T17:25:00-06:00
+130800003,13080,Yahualica,El Arenal,Huasteca,20.91,-98.387222,245,596,217,no,medio,inundacion,no,149,2026-12-04T14:21:00-06:00
+130800004,13080,Yahualica,Atlajco,Huasteca,20.909139,-98.348801,394,284,79,no,medio,crecida_de_rio,no,71,2026-12-04T17:48:00-06:00
+130800006,13080,Yahualica,Chompeletla,Huasteca,20.893333,-98.371667,409,286,74,no,medio,deslave,no,72,2026-12-04T17:42:00-06:00
+130800011,13080,Yahualica,Mecatlán,Huasteca,20.934682,-98.402453,438,2080,705,no,bajo,inundacion,no,166,2026-12-04T14:43:00-06:00
+130800016,13080,Yahualica,Pepeyocatitla,Huasteca,20.914481,-98.39612,229,1082,330,no,critico,deslave,no,920,2026-12-04T17:53:00-06:00
+130800017,13080,Yahualica,Santa Teresa,Huasteca,20.890503,-98.383551,300,4941,1255,no,bajo,crecida_de_rio,no,395,2026-12-04T17:19:00-06:00
+130800021,13080,Yahualica,Tepetitla,Huasteca,20.962019,-98.383261,483,1245,401,no,medio,inundacion,no,311,2026-12-04T16:23:00-06:00
+130800027,13080,Yahualica,Zoquitipán,Huasteca,20.909645,-98.432462,291,1447,641,no,alto,inundacion,si,796,2026-12-04T17:25:00-06:00
